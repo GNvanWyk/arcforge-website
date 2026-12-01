@@ -3,7 +3,7 @@
   Precision CNC Plasma Cutting & Custom Metal Fabrication
 */
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 :root {
   /* Default Dark Mode Tokens */
@@ -19,6 +19,14 @@
   --text-body: #94a3b8;
   --text-muted: #64748b;
   --grid-dot: rgba(255, 255, 255, 0.06);
+  /* Industrial accents: molten "spark" amber (used sparingly next to the
+     brand cyan), engineering-drawing grid lines and panel registration marks */
+  --spark: #ff8a1f;
+  --spark-glow: rgba(255, 138, 31, 0.55);
+  --grid-minor: rgba(148, 163, 184, 0.045);
+  --grid-major: rgba(0, 229, 255, 0.05);
+  --reg-mark: rgba(0, 229, 255, 0.4);
+  --path-dash: rgba(148, 163, 184, 0.25);
 }
 
 /* Light Mode Tokens Override */
@@ -35,6 +43,12 @@ html.light {
   --text-body: #475569;
   --text-muted: #94a3b8;
   --grid-dot: rgba(15, 23, 42, 0.06);
+  --spark: #ea580c;
+  --spark-glow: rgba(234, 88, 12, 0.35);
+  --grid-minor: rgba(15, 23, 42, 0.04);
+  --grid-major: rgba(3, 105, 161, 0.07);
+  --reg-mark: rgba(3, 105, 161, 0.45);
+  --path-dash: rgba(71, 85, 105, 0.3);
 }
 
 /* Base styling */
@@ -131,6 +145,7 @@ html.light .border-slate-800\/60,
 html.light .border-slate-800\/90,
 html.light .border-slate-700\/80,
 html.light .border-slate-700\/70,
+html.light .divide-slate-800 > :not([hidden]) ~ :not([hidden]),
 html.light .divide-slate-800\/60 > :not([hidden]) ~ :not([hidden]) {
   border-color: #d6dde6 !important;
 }
@@ -264,6 +279,12 @@ html.light .plasma-panel {
   box-shadow: 0 14px 34px -10px var(--plasma-glow);
 }
 
+/* Light mode forces .border-slate-800 grey with !important; keep the accent
+   border on hover for cards that carry that class (e.g. How It Works steps) */
+html.light .plasma-panel-hover:hover {
+  border-color: var(--plasma-cyan) !important;
+}
+
 /* Electric Plasma Glow Button */
 .btn-plasma-primary {
   background: linear-gradient(135deg, #00e5ff 0%, #0284c7 100%);
@@ -302,36 +323,259 @@ html.light .plasma-border-glow {
   box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.1);
 }
 
-/* Ambient Arc Lighting */
-.plasma-ambient {
+/* ---------------------------------------------------------------------------
+   Industrial details
+   --------------------------------------------------------------------------- */
+
+/* Section labels: monospaced, like a drawing title block, led by a small
+   amber "spark" square */
+.eyebrow {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-right: 0.6em;
+  vertical-align: middle;
+  transform: translateY(-1px);
+  background: var(--spark);
+  box-shadow: 0 0 8px var(--spark-glow);
+}
+
+/* Glowing amber status dot (hero controller header) */
+.spark-dot {
+  background: var(--spark);
+  box-shadow: 0 0 8px var(--spark-glow);
+}
+
+/* Corner registration marks, like the crop marks on a cutting drawing.
+   Opt-in: add .reg-marks next to .plasma-panel. Drawn as backgrounds, so they
+   never clip content or hover shadows. */
+.reg-marks {
+  background-color: var(--panel-bg);
+  background-image:
+    linear-gradient(var(--reg-mark), var(--reg-mark)), linear-gradient(var(--reg-mark), var(--reg-mark)),
+    linear-gradient(var(--reg-mark), var(--reg-mark)), linear-gradient(var(--reg-mark), var(--reg-mark)),
+    linear-gradient(var(--reg-mark), var(--reg-mark)), linear-gradient(var(--reg-mark), var(--reg-mark)),
+    linear-gradient(var(--reg-mark), var(--reg-mark)), linear-gradient(var(--reg-mark), var(--reg-mark));
+  background-size:
+    14px 1.5px, 1.5px 14px, 14px 1.5px, 1.5px 14px,
+    14px 1.5px, 1.5px 14px, 14px 1.5px, 1.5px 14px;
+  background-position:
+    left 10px top 10px, left 10px top 10px,
+    right 10px top 10px, right 10px top 10px,
+    left 10px bottom 10px, left 10px bottom 10px,
+    right 10px bottom 10px, right 10px bottom 10px;
+  background-repeat: no-repeat;
+}
+
+/* Cut path: a dashed line that a torch "cuts" when it scrolls into view
+   (initCutPaths adds .is-cut, then .is-done once the torch arrives).
+   Without JS, or with reduced motion, it shows as a plain line. */
+.cut-path {
+  position: relative;
+  height: 2px;
+  background-image: repeating-linear-gradient(90deg, var(--path-dash) 0 8px, transparent 8px 14px);
+}
+
+.cut-path::after {
+  content: '';
   position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  background: linear-gradient(90deg, var(--plasma-sky), var(--plasma-cyan));
+  box-shadow: 0 0 8px var(--plasma-glow);
+  /* width (not transform) so the line and the torch's `left` animate on the
+     same thread and stay together */
+  transition: width 2.4s cubic-bezier(0.45, 0, 0.25, 1);
+}
+
+.cut-path-torch {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
   border-radius: 50%;
-  filter: blur(110px);
+  background: #ffffff;
+  box-shadow: 0 0 6px 2px var(--plasma-cyan), 0 0 18px 6px var(--spark-glow);
+  opacity: 0;
+  transition: left 2.4s cubic-bezier(0.45, 0, 0.25, 1), opacity 0.4s ease;
+}
+
+.cut-path.is-cut::after {
+  width: 100%;
+}
+
+.cut-path.is-cut .cut-path-torch {
+  left: 100%;
+  opacity: 1;
+}
+
+.cut-path.is-done .cut-path-torch {
+  opacity: 0;
+}
+
+/* Cut path with nodes (How It Works): initCutPaths moves the torch node to
+   node, easing in and out so it slows down before each one, then "pierces" it
+   (flash + spark burst) and moves on. The cut line follows via --cut. */
+.cut-path--nodes::after,
+.cut-path--nodes.is-cut::after {
+  width: var(--cut, 0%);
+  transition: width 1.15s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.cut-path--nodes .cut-path-torch {
+  transition: left 1.15s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+/* Torch flares while it pierces */
+.cut-path.is-piercing .cut-path-torch {
+  transform: scale(1.5);
+  box-shadow: 0 0 8px 3px #ffffff, 0 0 16px 6px var(--plasma-cyan), 0 0 30px 10px var(--spark-glow);
+}
+
+.cut-path-node {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  border: 2px solid var(--path-dash);
+  background: var(--bg-main);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  z-index: 1;
+}
+
+.cut-path-node.is-lit {
+  border-color: var(--plasma-cyan);
+  background: var(--plasma-cyan);
+  box-shadow: 0 0 10px var(--plasma-glow);
+}
+
+/* Pierce flash: a hot white-amber bloom that expands and fades */
+.cut-path-node::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 0 22%, var(--spark-glow) 45%, transparent 70%);
+  opacity: 0;
   pointer-events: none;
-  z-index: 0;
-  transition: opacity 0.5s ease;
 }
 
-html.light .plasma-ambient {
-  opacity: 0.35;
+.cut-path-node.is-lit::after {
+  animation: cut-pierce-flash 0.6s ease-out;
 }
 
-/* Cutting Arc Beam Animation */
-@keyframes plasma-torch-glow {
-  0%, 100% {
-    opacity: 0.3;
-    transform: scale(1);
-    filter: blur(80px);
+@keyframes cut-pierce-flash {
+  0% { opacity: 1; transform: scale(0.4); }
+  100% { opacity: 0; transform: scale(2.4); }
+}
+
+/* Spark burst (particles added by initCutPaths, removed after the animation) */
+.cut-spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.cut-spark i {
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 9px;
+  height: 2px;
+  border-radius: 1px;
+  background: linear-gradient(90deg, #ffffff, var(--spark));
+  transform-origin: 0 50%;
+  opacity: 0;
+  animation: cut-spark-fly 0.65s ease-out forwards;
+}
+
+@keyframes cut-spark-fly {
+  0% { opacity: 1; transform: rotate(var(--a)) translateX(3px) scaleX(0.4); }
+  70% { opacity: 1; }
+  100% { opacity: 0; transform: rotate(var(--a)) translateX(var(--r, 24px)) scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cut-path::after,
+  .cut-path--nodes::after,
+  .cut-path--nodes.is-cut::after {
+    width: 100%;
+    transition: none;
   }
-  50% {
-    opacity: 0.55;
-    transform: scale(1.08);
-    filter: blur(100px);
+
+  .cut-path-torch {
+    display: none;
+  }
+
+  .cut-path-node {
+    border-color: var(--plasma-cyan);
+    background: var(--plasma-cyan);
+    transition: none;
   }
 }
 
-.animate-plasma-torch {
-  animation: plasma-torch-glow 5s ease-in-out infinite;
+/* Plate-thickness range bars in the capabilities table (track = 0-20 mm) */
+.thk-bar {
+  position: relative;
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(148, 163, 184, 0.14);
+}
+
+.thk-fill,
+.thk-edge {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 3px;
+}
+
+.thk-fill {
+  background: linear-gradient(90deg, var(--plasma-sky), var(--plasma-cyan));
+  box-shadow: 0 0 8px var(--plasma-glow-subtle);
+}
+
+/* Edge-start-only range: amber hatching */
+.thk-edge {
+  background: repeating-linear-gradient(135deg, var(--spark) 0 3px, transparent 3px 6px);
+  opacity: 0.85;
+}
+
+html.light .thk-bar {
+  background: #e2e8f0;
+}
+
+/* Recent-work photo tiles: slow zoom on hover */
+.work-tile img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.work-tile:hover img,
+.work-tile:focus-visible img {
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-tile img {
+    transition: none;
+  }
 }
 
 /* Interactive File Upload Zone */
@@ -397,10 +641,15 @@ html.light #toast-notification {
   box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15) !important;
 }
 
-/* Grid Pattern Background Overlay */
+/* Engineering-drawing grid: fine 24px lines with a heavier line every 120px */
 .metal-grid-bg {
-  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
-  background-size: 32px 32px;
+  background-image:
+    linear-gradient(var(--grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(var(--grid-minor) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-minor) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+  background-position: -1px -1px;
 }
 
 /* Navbar Scrolled State Styles for Smooth Theme Handling */
@@ -454,7 +703,6 @@ html.light .theme-toggle-btn:hover {
 @media print {
   #main-navbar,
   footer,
-  .plasma-ambient,
   .terms-cta {
     display: none !important;
   }

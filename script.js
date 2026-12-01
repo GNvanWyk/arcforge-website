@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initQuoteForm();
   initTurnstile();
   initDynamicYear();
+  initCutPaths();
 });
 
 /**
@@ -512,4 +513,93 @@ function initDynamicYear() {
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
+}
+
+/**
+ * Cut paths: dashed lines (.cut-path) that a torch "cuts" once, when they
+ * scroll into view. A plain path is cut in one sweep (.is-cut, then .is-done).
+ * A path with nodes (.cut-path--nodes, How It Works) is cut node to node: the
+ * torch eases in and out of each node, pierces it (flash + sparks), pauses,
+ * then moves on. Reduced-motion visitors get the finished line from the CSS.
+ */
+function initCutPaths() {
+  const paths = document.querySelectorAll('.cut-path');
+  if (!paths.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      runCutPath(entry.target);
+    });
+  }, { threshold: 1, rootMargin: '0px 0px -12% 0px' });
+
+  paths.forEach((path) => observer.observe(path));
+}
+
+function runCutPath(path) {
+  const torch = path.querySelector('.cut-path-torch');
+  const nodes = Array.from(path.querySelectorAll('.cut-path-node'));
+
+  // Plain path: one sweep
+  if (!torch || !nodes.length) {
+    path.classList.add('is-cut');
+    if (torch) {
+      torch.addEventListener('transitionend', (e) => {
+        if (e.propertyName === 'left') path.classList.add('is-done');
+      });
+    }
+    return;
+  }
+
+  const TRAVEL_MS = 1150; // keep in sync with the .cut-path--nodes transitions in styles.css
+  const PIERCE_MS = 550; // pause on each node before moving on
+  const stops = nodes.map((node) => parseFloat(node.style.left) || 0);
+  let current = 0;
+
+  // Timer-driven rather than transitionend, which can be skipped (e.g. background tabs)
+  const moveTo = (index) => {
+    torch.style.left = stops[index] + '%';
+    path.style.setProperty('--cut', stops[index] + '%');
+    if (index > 0) setTimeout(pierce, TRAVEL_MS);
+  };
+
+  const pierce = () => {
+    const node = nodes[current];
+    node.classList.add('is-lit');
+    burstSparks(node);
+    path.classList.add('is-piercing');
+    setTimeout(() => path.classList.remove('is-piercing'), 260);
+
+    if (current === nodes.length - 1) {
+      setTimeout(() => path.classList.add('is-done'), PIERCE_MS);
+      return;
+    }
+    current += 1;
+    setTimeout(() => moveTo(current), PIERCE_MS);
+  };
+
+  // Torch appears on the first node and pierces it, then travels on
+  moveTo(0);
+  path.classList.add('is-cut');
+  setTimeout(pierce, 350);
+}
+
+// Short-lived spark particles flying out of a pierced node
+function burstSparks(node) {
+  const burst = document.createElement('span');
+  burst.className = 'cut-spark';
+  burst.setAttribute('aria-hidden', 'true');
+  const count = 10;
+  for (let i = 0; i < count; i++) {
+    const spark = document.createElement('i');
+    const angle = (360 / count) * i + (Math.random() * 30 - 15);
+    spark.style.setProperty('--a', angle + 'deg');
+    spark.style.setProperty('--r', 16 + Math.random() * 16 + 'px');
+    spark.style.animationDelay = Math.random() * 70 + 'ms';
+    burst.appendChild(spark);
+  }
+  node.appendChild(burst);
+  setTimeout(() => burst.remove(), 900);
 }

@@ -12,8 +12,12 @@
   <meta property="og:title" content="ArcForge Designs | CNC Plasma Cutting &amp; Welding, Somerset West" />
   <meta property="og:description" content="ArcForge Designs offers CNC plasma cutting of steel from 3 to 20 mm, MIG welding, fabrication and CAD/DXF file repair from our workshop in Somerset West." />
   <meta property="og:url" content="https://arcforgedesigns.co.za/" />
-  <meta property="og:image" content="https://arcforgedesigns.co.za/logo-full.svg" />
-  <meta property="og:image:alt" content="ArcForge Designs logo" />
+  <meta property="og:image" content="https://arcforgedesigns.co.za/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ArcForge Designs CNC plasma table cutting a steel plate, with the ArcForge Designs logo" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!-- Structured data: local business details for search engines -->
   <script type="application/ld+json">
   {
@@ -23,7 +27,7 @@
     "name": "ArcForge Designs",
     "url": "https://arcforgedesigns.co.za/",
     "logo": "https://arcforgedesigns.co.za/logo-full.svg",
-    "image": "https://arcforgedesigns.co.za/logo-full.svg",
+    "image": "https://arcforgedesigns.co.za/og-image.jpg",
     "telephone": "+27614936965",
     "email": "gean@arcforgedesigns.co.za",
     "geo": {
@@ -75,12 +79,6 @@
 </head>
 <body class="bg-[#0b1015] text-slate-100 min-h-screen selection:bg-[#00e5ff] selection:text-slate-950 relative overflow-x-hidden antialiased metal-grid-bg">
 
-  <!-- Ambient Plasma Glow Lighting -->
-  <div class="plasma-ambient top-0 left-1/3 w-[600px] h-[600px] bg-[#00e5ff]/10 animate-plasma-torch"></div>
-  <div class="plasma-ambient top-[32rem] right-[-100px] w-[500px] h-[500px] bg-[#0284c7]/15"></div>
-  <div class="plasma-ambient top-[72rem] left-[-80px] w-[550px] h-[550px] bg-[#00e5ff]/10"></div>
-  <div class="plasma-ambient bottom-40 right-10 w-[600px] h-[600px] bg-[#0284c7]/12"></div>
-
   <!-- ================================================================= -->
   <!-- HEADER / NAVIGATION                                              -->
   <!-- ================================================================= -->
@@ -89,8 +87,8 @@
       <div class="flex items-center justify-between h-20">
         
         <!-- Business Logo -->
-        <a href="#" class="flex items-center gap-3 group">
-          <div class="w-14 h-14 rounded-xl bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center shadow-lg shadow-[#00e5ff]/20 group-hover:scale-105 group-hover:border-[#00e5ff] transition-all duration-300">
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-14 h-14 rounded-md bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center shadow-lg shadow-[#00e5ff]/20 group-hover:scale-105 group-hover:border-[#00e5ff] transition-all duration-300">
             <!-- ArcForge Designs Brand Mark -->
             <svg class="w-9 h-9 text-[#00e5ff] drop-shadow-[0_0_6px_rgba(0,240,255,0.7)]" viewBox="0 0 511.93399 525.23798" xmlns="http://www.w3.org/2000/svg">
               <g transform="translate(130.06667,84.764469)">
@@ -108,7 +106,6 @@
 
         <!-- Desktop Navigation Links -->
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-          <a href="index.html" class="hover:text-[#00e5ff] transition-colors">Home</a>
           <a href="#services" class="hover:text-[#00e5ff] transition-colors">Services</a>
           <a href="#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities</a>
           <a href="#how-it-works" class="hover:text-[#00e5ff] transition-colors">How It Works</a>
@@ -177,7 +174,6 @@
 
     <!-- Mobile Dropdown Navigation Drawer -->
     <div id="mobile-menu" class="hidden md:hidden bg-[#0b1015]/98 border-b border-slate-800 backdrop-blur-2xl px-4 pt-3 pb-6 space-y-3">
-      <a href="index.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Home</a>
       <a href="#services" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Services</a>
       <a href="#capabilities" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Capabilities</a>
       <a href="#how-it-works" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">How It Works</a>
@@ -192,72 +188,68 @@
     </div>
   </header>
 
+  <main class="relative z-10">
+
   <!-- ================================================================= -->
   <!-- HERO SECTION                                                      -->
   <!-- ================================================================= -->
-  <section class="pt-32 pb-20 md:pt-40 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
+  <section class="pt-32 pb-16 md:pt-40 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      
+
       <!-- Hero Copy -->
       <div class="lg:col-span-7 text-center lg:text-left">
-        
-        <!-- Electric Plasma Badge -->
-        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/90 border border-[#00e5ff]/30 text-[#00e5ff] text-xs font-semibold uppercase tracking-wider mb-6 shadow-sm shadow-[#00e5ff]/10">
-          <span class="w-2 h-2 rounded-full bg-[#00e5ff] animate-ping"></span>
-          <span>Precision CNC Plasma Cutting &bull; Custom Metal Fabrication</span>
-        </div>
 
-        <!-- Main Headline -->
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-[1.15] brand-font">
-          High-Precision CNC Plasma Cutting & <span class="bg-gradient-to-r from-[#00e5ff] via-[#38f5ff] to-[#0284c7] bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(0,240,255,0.4)]">Custom Metal Fabrication</span>
+        <!-- Main Headline (the small first line carries the search keywords) -->
+        <h1 class="brand-font mb-6">
+          <span class="eyebrow block text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-5">CNC Plasma Cutting &amp; Fabrication &middot; Somerset West</span>
+          <span class="block text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.02]">
+            Your drawing,
+            <span class="block bg-gradient-to-r from-[#00e5ff] via-[#38f5ff] to-[#0284c7] bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(0,240,255,0.35)]">cut in steel.</span>
+          </span>
         </h1>
 
         <!-- Subtext -->
-        <p class="text-lg sm:text-xl text-slate-300 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
-          We transform your CAD drawings, DXF files, and sketches into clean, dimensionally accurate cut metal parts with minimal dross. From one-off prototypes to small to medium production runs.
+        <p class="text-lg sm:text-xl text-slate-300 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0 font-normal">
+          Send us a DXF, a CAD file or a dimensioned sketch. We&rsquo;ll quote within one business day, cut it on our CNC plasma table and weld or finish it if you need. One-offs and small production runs.
         </p>
 
         <!-- CTA Buttons -->
-        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-12">
-          <a href="#quote" class="btn-plasma-primary w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold uppercase tracking-wider text-center">
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+          <a href="#quote" class="btn-plasma-primary w-full sm:w-auto px-8 py-4 rounded-md text-base font-bold uppercase tracking-wider text-center">
             Request a Free Quote
           </a>
-          <a href="#capabilities" class="btn-secondary-mode w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all text-center">
-            Explore Capabilities &rarr;
+          <a href="#recent-work" class="btn-secondary-mode w-full sm:w-auto px-8 py-4 rounded-md text-base font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all text-center">
+            See Our Work &rarr;
           </a>
         </div>
 
-        <!-- Quick Spec Counters -->
-        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 text-left">
-          <div class="p-3 rounded-lg bg-slate-900/50 border border-slate-800">
-            <div class="text-2xl sm:text-3xl font-bold text-white brand-font">3mm &ndash; 20mm</div>
-            <div class="text-[11px] text-slate-400 font-medium uppercase tracking-wider mt-1">Plate Thickness</div>
+        <!-- Spec strip, styled like a drawing title block -->
+        <dl class="grid grid-cols-3 divide-x divide-slate-800 border border-slate-800 rounded-md bg-slate-900/50 text-left max-w-xl mx-auto lg:mx-0">
+          <div class="p-3 sm:p-4">
+            <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-slate-400">Plate</dt>
+            <dd class="text-lg sm:text-2xl font-bold text-white brand-font mt-1">3&ndash;20 mm</dd>
           </div>
-          <div class="p-3 rounded-lg bg-slate-900/50 border border-slate-800">
-            <div class="text-2xl sm:text-3xl font-bold text-white brand-font">&plusmn;1mm</div>
-            <div class="text-[11px] text-slate-400 font-medium uppercase tracking-wider mt-1">Typical Tolerance</div>
+          <div class="p-3 sm:p-4">
+            <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-slate-400">Tolerance</dt>
+            <dd class="text-lg sm:text-2xl font-bold text-white brand-font mt-1">&plusmn;1 mm</dd>
           </div>
-          <div class="p-3 rounded-lg bg-slate-900/50 border border-slate-800">
-            <div class="text-2xl sm:text-3xl font-bold text-white brand-font">3&ndash;5 Days</div>
-            <div class="text-[11px] text-slate-400 font-medium uppercase tracking-wider mt-1">Typical Turnaround</div>
+          <div class="p-3 sm:p-4">
+            <dt class="font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-slate-400">Turnaround</dt>
+            <dd class="text-lg sm:text-2xl font-bold text-white brand-font mt-1">3&ndash;5 days</dd>
           </div>
-        </div>
+        </dl>
 
       </div>
 
       <!-- Hero Visual: CNC Plasma Torch Cutting Graphic & Material Badges -->
       <div class="lg:col-span-5 relative">
-        <div class="plasma-panel p-6 sm:p-8 rounded-3xl plasma-border-glow relative overflow-hidden">
-          
-          <!-- Inner Torch Highlight Glow -->
-          <div class="absolute -top-16 -right-16 w-40 h-40 bg-[#00e5ff]/20 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="plasma-panel reg-marks p-6 sm:p-8 rounded-lg plasma-border-glow relative overflow-hidden">
 
+          <!-- Controller header -->
           <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
-            <div class="flex items-center gap-2 min-w-0">
-              <span class="w-3 h-3 rounded-full bg-red-500/80 shrink-0"></span>
-              <span class="w-3 h-3 rounded-full bg-yellow-500/80 shrink-0"></span>
-              <span class="w-3 h-3 rounded-full bg-emerald-500/80 shrink-0"></span>
-              <span class="text-xs font-mono text-slate-400 ml-2 truncate">torch_controller.dxf</span>
+            <div class="flex items-center gap-2.5 min-w-0 font-mono text-[11px] uppercase tracking-wider">
+              <span class="spark-dot w-2 h-2 rounded-full shrink-0 motion-safe:animate-pulse" aria-hidden="true"></span>
+              <span class="text-slate-300 font-semibold truncate">ArcForge CNC &middot; Table 01</span>
             </div>
             <span data-cnc-field="status" class="text-xs px-2.5 py-1 rounded bg-[#00e5ff]/10 text-[#00e5ff] border border-[#00e5ff]/30 font-mono font-semibold whitespace-nowrap shrink-0 min-w-[calc(13ch+22px)] text-center ml-2">
               PLASMA ACTIVE
@@ -265,7 +257,7 @@
           </div>
 
           <!-- Simulated Cutting Bed (values driven live by cnc-sim.js) -->
-          <div class="relative bg-slate-950 rounded-2xl p-6 border border-slate-800/80 mb-6 font-mono text-xs text-slate-300">
+          <div class="relative bg-slate-950 rounded-lg p-6 border border-slate-800/80 mb-6 font-mono text-xs text-slate-300">
             <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-slate-400 mb-4 pb-2 border-b border-slate-900">
               <span class="whitespace-nowrap">TORCH VOLTAGE: <strong data-cnc-field="voltage" class="inline-block min-w-[4ch] text-[#00e5ff]">128V</strong></span>
               <span class="whitespace-nowrap">FEED RATE: <strong data-cnc-field="feed" class="inline-block min-w-[12ch] text-right text-white">2400 mm/min</strong></span>
@@ -286,7 +278,7 @@
             </div>
 
             <!-- Virtual CNC Plasma Table -->
-            <div class="mt-5 -mx-3 sm:mx-0 p-2 sm:p-3 rounded-xl bg-slate-900/80 border border-slate-800">
+            <div class="mt-5 -mx-3 sm:mx-0 p-2 sm:p-3 rounded-md bg-slate-900/80 border border-slate-800">
               <canvas
                 data-cnc-sim
                 data-cnc-speed="3.5"
@@ -306,20 +298,12 @@
           </div>
 
           <!-- Link to the interactive draw-and-cut page -->
-          <a href="cut-your-own.html" class="btn-secondary-mode flex items-center justify-center gap-2 w-full mb-6 px-5 py-3 rounded-xl text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
+          <a href="cut-your-own.html" class="btn-secondary-mode flex items-center justify-center gap-2 w-full px-5 py-3 rounded-md text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
             <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
             </svg>
             <span>Draw &amp; Cut Your Own Part &rarr;</span>
           </a>
-
-          <!-- Material Badges -->
-          <div class="flex flex-wrap gap-2 text-xs font-semibold">
-            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Mild Steel (3&ndash;20mm)</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Stainless Steel (304/316)</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Aluminum Plate</span>
-            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">Checkered Tread Plate</span>
-          </div>
 
         </div>
       </div>
@@ -330,16 +314,16 @@
   <!-- ================================================================= -->
   <!-- SERVICES & CAPABILITIES GRID (CARDS)                              -->
   <!-- ================================================================= -->
-  <section id="services" class="py-24 bg-[#11161d] border-y border-slate-800/80 relative z-10">
+  <section id="services" class="py-24 relative z-10 scroll-mt-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#00e5ff] mb-2 block">Our Core Solutions</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight brand-font mb-4">
-          Services & Industrial Capabilities
+
+      <div class="max-w-3xl mb-14">
+        <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">Services</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font mb-4 leading-tight">
+          Cutting, CAD and fabrication under one roof
         </h2>
         <p class="text-slate-400 text-base sm:text-lg">
-          From digital CAD geometry to high-amperage plasma arc cutting and post-processing fabrication, we deliver ready-to-weld, bolt-together metal parts.
+          Bring us a file, a sketch or a broken part. We prepare the drawing, cut it on our CNC plasma table, and weld, grind and paint it into a finished component.
         </p>
       </div>
 
@@ -347,9 +331,9 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         
         <!-- Card 1: CNC Plasma Cutting -->
-        <div class="plasma-panel plasma-panel-hover p-8 rounded-3xl flex flex-col justify-between">
+        <div class="plasma-panel reg-marks plasma-panel-hover p-8 rounded-lg flex flex-col justify-between">
           <div>
-            <div class="w-14 h-14 rounded-2xl bg-[#00e5ff]/10 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] mb-6 shadow-md shadow-[#00e5ff]/10">
+            <div class="w-14 h-14 rounded-lg bg-[#00e5ff]/10 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] mb-6 shadow-md shadow-[#00e5ff]/10">
               <!-- Cutting Torch Icon -->
               <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -385,9 +369,9 @@
         </div>
 
         <!-- Card 2: CAD & Vectorization -->
-        <div class="plasma-panel plasma-panel-hover p-8 rounded-3xl flex flex-col justify-between">
+        <div class="plasma-panel reg-marks plasma-panel-hover p-8 rounded-lg flex flex-col justify-between">
           <div>
-            <div class="w-14 h-14 rounded-2xl bg-[#0284c7]/15 border border-[#0284c7]/40 flex items-center justify-center text-[#38f5ff] mb-6 shadow-md shadow-[#0284c7]/10">
+            <div class="w-14 h-14 rounded-lg bg-[#0284c7]/15 border border-[#0284c7]/40 flex items-center justify-center text-[#38f5ff] mb-6 shadow-md shadow-[#0284c7]/10">
               <!-- CAD / Geometry Icon -->
               <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
@@ -423,9 +407,9 @@
         </div>
 
         <!-- Card 3: Fabrication & Assembly -->
-        <div class="plasma-panel plasma-panel-hover p-8 rounded-3xl flex flex-col justify-between">
+        <div class="plasma-panel reg-marks plasma-panel-hover p-8 rounded-lg flex flex-col justify-between">
           <div>
-            <div class="w-14 h-14 rounded-2xl bg-[#00e5ff]/10 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] mb-6 shadow-md shadow-[#00e5ff]/10">
+            <div class="w-14 h-14 rounded-lg bg-[#00e5ff]/10 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] mb-6 shadow-md shadow-[#00e5ff]/10">
               <!-- Welding & Fabrication Icon -->
               <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
@@ -466,97 +450,167 @@
   </section>
 
   <!-- ================================================================= -->
+  <!-- RECENT WORK (photo strip; full set on gallery.html)               -->
+  <!-- ================================================================= -->
+  <section id="recent-work" class="py-20 bg-[#11161d] border-y border-slate-800/80 relative z-10 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+        <div>
+          <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">Recent Work</span>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font leading-tight">Straight off the table</h2>
+        </div>
+        <a href="gallery.html" class="inline-flex items-center text-sm font-bold text-[#00e5ff] hover:text-white uppercase tracking-wider group shrink-0">
+          <span>View the gallery</span>
+          <span class="ml-1 transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <img src="gallery/plasma-cutting-plate.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+               alt="CNC plasma torch mid-cut on a steel plate, sparks flying across the water table"
+               class="absolute inset-0 w-full h-full object-cover object-[50%_75%]" />
+          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">In action</span>
+            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Plate cutting</span>
+          </span>
+        </a>
+        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <img src="gallery/gussets-brackets-sheet.jpg" width="900" height="1600" loading="lazy" decoding="async"
+               alt="Steel sheet with nested gussets, brackets and drilled base plates cut out"
+               class="absolute inset-0 w-full h-full object-cover" />
+          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Client parts</span>
+            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Gussets &amp; brackets</span>
+          </span>
+        </a>
+        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
+               alt="Steel channel with a clean rectangular hole plasma cut through its face"
+               class="absolute inset-0 w-full h-full object-cover" />
+          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Structural</span>
+            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Channel cut-out</span>
+          </span>
+        </a>
+        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
+               alt="Steel sheet skeletons left after nesting, with a pattern of triangle and circle cut-outs"
+               class="absolute inset-0 w-full h-full object-cover" />
+          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Offcut</span>
+            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Nesting skeletons</span>
+          </span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================================= -->
   <!-- DETAILED CAPABILITIES & TECHNICAL SPECIFICATIONS                  -->
   <!-- ================================================================= -->
-  <section id="capabilities" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      
+  <section id="capabilities" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 scroll-mt-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
       <div class="lg:col-span-5">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#00e5ff] mb-2 block">Technical Benchmark</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight brand-font mb-6 leading-tight">
-          Shop Capabilities & Cutting Specifications
+        <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">Capabilities</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font mb-6 leading-tight">
+          Shop capabilities &amp; cutting specs
         </h2>
         <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
           Our CNC plasma cutting setup is calibrated for clean pierce initiation, consistent kerf compensation, and minimized heat-affected zones (HAZ).
         </p>
 
         <div class="space-y-4 text-sm">
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <h4 class="font-bold text-white mb-1 flex items-center gap-2">
+          <div class="plasma-panel-hover p-4 rounded-md bg-slate-900/80 border border-slate-800">
+            <h3 class="font-bold text-white mb-1 flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#00e5ff]"></span>
               Supported Design Formats
-            </h4>
+            </h3>
             <p class="text-xs text-slate-400">DXF (preferred), DWG, SVG and dimensioned PDF drawings. Photos or dimensioned sketches accepted for our design service.</p>
           </div>
 
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <h4 class="font-bold text-white mb-1 flex items-center gap-2">
+          <div class="plasma-panel-hover p-4 rounded-md bg-slate-900/80 border border-slate-800">
+            <h3 class="font-bold text-white mb-1 flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#00e5ff]"></span>
               Cutting Equipment
-            </h4>
+            </h3>
             <p class="text-xs text-slate-400">CNC gantry plasma cutter with a 2,600 x 6,000 mm cutting bed and a Hypertherm 100A plasma source (air plasma, 3&ndash;20mm).</p>
           </div>
 
-          <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
-            <h4 class="font-bold text-white mb-1 flex items-center gap-2">
+          <div class="plasma-panel-hover p-4 rounded-md bg-slate-900/80 border border-slate-800">
+            <h3 class="font-bold text-white mb-1 flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-[#00e5ff]"></span>
               Material Inventory
-            </h4>
+            </h3>
             <p class="text-xs text-slate-400">Mild steel, stainless steel (304/316), aluminium plate and checkered tread plate. Bring your own material or ask about availability.</p>
           </div>
         </div>
       </div>
 
-      <!-- Capabilities Data Table -->
+      <!-- Materials table -->
       <div class="lg:col-span-7">
-        <div class="plasma-panel rounded-3xl p-6 sm:p-8 border border-slate-800 overflow-x-auto">
-          <table class="w-full text-left text-sm">
-            <thead>
-              <tr class="border-b border-slate-800 text-xs font-semibold text-slate-400 uppercase tracking-wider">
-                <th class="pb-4">Material</th>
-                <th class="pb-4">Gauge Range</th>
-                <th class="pb-4 text-right">Typical Tolerance</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-800/60 font-mono text-xs text-slate-300">
-              <tr>
-                <td class="py-4 font-sans font-bold text-white flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-slate-500"></span>
-                  Mild Steel
-                </td>
-                <td class="py-4 text-[#00e5ff]">3mm &ndash; 20mm</td>
-                <td class="py-4 text-right text-white">&plusmn;1.0 mm</td>
-              </tr>
-              <tr>
-                <td class="py-4 font-sans font-bold text-white flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-[#00e5ff]"></span>
-                  Stainless Steel
-                </td>
-                <td class="py-4 text-[#00e5ff]">3mm &ndash; 16mm<span class="block text-[10px] text-slate-400 font-sans">20mm edge start only</span></td>
-                <td class="py-4 text-right text-white">&plusmn;1.0 mm</td>
-              </tr>
-              <tr>
-                <td class="py-4 font-sans font-bold text-white flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                  Aluminum
-                </td>
-                <td class="py-4 text-[#00e5ff]">3mm &ndash; 16mm<span class="block text-[10px] text-slate-400 font-sans">20mm edge start only</span></td>
-                <td class="py-4 text-right text-white">&plusmn;1.5 mm</td>
-              </tr>
-              <tr>
-                <td class="py-4 font-sans font-bold text-white flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                  Tread Plate
-                </td>
-                <td class="py-4 text-[#00e5ff]">3mm &ndash; 20mm</td>
-                <td class="py-4 text-right text-white">&plusmn;1.0 mm</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="plasma-panel reg-marks rounded-lg p-6 sm:p-8 border border-slate-800">
 
-          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-            <span>Custom stock gauges available upon request</span>
-            <a href="#quote" class="text-[#00e5ff] font-semibold hover:underline">Check availability &rarr;</a>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+              <thead>
+                <tr class="border-b border-slate-800 text-xs font-semibold text-slate-400 uppercase tracking-wider">
+                  <th class="pb-4 font-mono font-semibold">Material</th>
+                  <th class="pb-4 font-mono font-semibold">Thickness</th>
+                  <th class="pb-4 font-mono font-semibold text-right">Typical Tolerance</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800/60 font-mono text-xs text-slate-300">
+                <tr>
+                  <td class="py-4 pr-4 font-sans font-bold text-white whitespace-nowrap">Mild Steel</td>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-3">
+                      <span class="w-[6.5rem] shrink-0 text-[#00e5ff]">3mm &ndash; 20mm</span>
+                      <span class="thk-bar flex-1 min-w-[72px]" aria-hidden="true"><span class="thk-fill" style="left:15%;width:85%"></span></span>
+                    </div>
+                  </td>
+                  <td class="py-4 text-right text-white whitespace-nowrap">&plusmn;1.0 mm</td>
+                </tr>
+                <tr>
+                  <td class="py-4 pr-4 font-sans font-bold text-white whitespace-nowrap">Stainless Steel</td>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-3">
+                      <span class="w-[6.5rem] shrink-0 text-[#00e5ff]">3mm &ndash; 16mm<span class="block text-[10px] text-slate-400 font-sans">20mm edge start only</span></span>
+                      <span class="thk-bar flex-1 min-w-[72px]" aria-hidden="true"><span class="thk-fill" style="left:15%;width:65%"></span><span class="thk-edge" style="left:80%;width:20%"></span></span>
+                    </div>
+                  </td>
+                  <td class="py-4 text-right text-white whitespace-nowrap">&plusmn;1.0 mm</td>
+                </tr>
+                <tr>
+                  <td class="py-4 pr-4 font-sans font-bold text-white whitespace-nowrap">Aluminium</td>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-3">
+                      <span class="w-[6.5rem] shrink-0 text-[#00e5ff]">3mm &ndash; 16mm<span class="block text-[10px] text-slate-400 font-sans">20mm edge start only</span></span>
+                      <span class="thk-bar flex-1 min-w-[72px]" aria-hidden="true"><span class="thk-fill" style="left:15%;width:65%"></span><span class="thk-edge" style="left:80%;width:20%"></span></span>
+                    </div>
+                  </td>
+                  <td class="py-4 text-right text-white whitespace-nowrap">&plusmn;1.5 mm</td>
+                </tr>
+                <tr>
+                  <td class="py-4 pr-4 font-sans font-bold text-white whitespace-nowrap">Tread Plate</td>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-3">
+                      <span class="w-[6.5rem] shrink-0 text-[#00e5ff]">3mm &ndash; 20mm</span>
+                      <span class="thk-bar flex-1 min-w-[72px]" aria-hidden="true"><span class="thk-fill" style="left:15%;width:85%"></span></span>
+                    </div>
+                  </td>
+                  <td class="py-4 text-right text-white whitespace-nowrap">&plusmn;1.0 mm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-400">
+            <span><span class="font-mono">Bars: 0&ndash;20 mm, hatched = edge start only.</span> Other plate thicknesses available on request.</span>
+            <a href="#quote" class="text-[#00e5ff] font-semibold hover:underline shrink-0">Check availability &rarr;</a>
           </div>
         </div>
       </div>
@@ -567,80 +621,91 @@
   <!-- ================================================================= -->
   <!-- HOW IT WORKS / ORDERING PROCESS (STEP-BY-STEP)                    -->
   <!-- ================================================================= -->
-  <section id="how-it-works" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-xs font-bold uppercase tracking-widest text-[#00e5ff] mb-2 block">Straightforward Workflow</span>
-      <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight brand-font mb-4">
-        How It Works: From DXF to Cut Metal
+  <section id="how-it-works" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 scroll-mt-20">
+    <div class="max-w-3xl mb-14">
+      <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">How It Works</span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font mb-4 leading-tight">
+        From DXF to cut metal in four steps
       </h2>
       <p class="text-slate-400 text-base sm:text-lg">
-        Fast, transparent, and built for speed. Get your custom parts produced in four simple steps.
+        Here&rsquo;s what happens after you send us your drawing.
       </p>
     </div>
 
+    <!-- Torch path linking the steps (large screens); nodes light up as the torch passes -->
+    <div class="hidden lg:block relative h-4 mb-6 mx-[11.5%]" aria-hidden="true">
+      <div class="cut-path cut-path--nodes absolute inset-x-0 top-1/2">
+        <span class="cut-path-node" style="left:0%"></span>
+        <span class="cut-path-node" style="left:33.333%"></span>
+        <span class="cut-path-node" style="left:66.667%"></span>
+        <span class="cut-path-node" style="left:100%"></span>
+        <span class="cut-path-torch"></span>
+      </div>
+    </div>
+
     <!-- Step-by-Step Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-      
+    <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
       <!-- Step 1 -->
-      <div class="plasma-panel p-6 rounded-2xl border border-slate-800 relative">
+      <li class="plasma-panel reg-marks plasma-panel-hover p-6 rounded-lg border border-slate-800 relative">
         <div class="flex items-center justify-between mb-4">
-          <div class="w-12 h-12 rounded-xl bg-[#00e5ff]/15 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] font-bold text-lg brand-font">
+          <div class="w-12 h-12 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] font-bold text-lg font-mono">
             01
           </div>
-          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Step One</span>
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">~2 minutes</span>
         </div>
         <h3 class="text-xl font-bold text-white mb-2 brand-font">Submit Your Design</h3>
         <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
           Upload your DXF, DWG, SVG, dimensioned PDF, or dimensioned hand sketch via our online form.
         </p>
-      </div>
+      </li>
 
       <!-- Step 2 -->
-      <div class="plasma-panel p-6 rounded-2xl border border-slate-800 relative">
+      <li class="plasma-panel reg-marks plasma-panel-hover p-6 rounded-lg border border-slate-800 relative">
         <div class="flex items-center justify-between mb-4">
-          <div class="w-12 h-12 rounded-xl bg-[#0284c7]/20 border border-[#0284c7]/40 flex items-center justify-center text-[#38f5ff] font-bold text-lg brand-font">
+          <div class="w-12 h-12 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] font-bold text-lg font-mono">
             02
           </div>
-          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Step Two</span>
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">~1 business day</span>
         </div>
-        <h3 class="text-xl font-bold text-white mb-2 brand-font">Material & Quote</h3>
+        <h3 class="text-xl font-bold text-white mb-2 brand-font">Material &amp; Quote</h3>
         <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
           We inspect file geometry, calculate sheet nesting, and provide a fast, comprehensive quote breakdown.
         </p>
-      </div>
+      </li>
 
       <!-- Step 3 -->
-      <div class="plasma-panel p-6 rounded-2xl border border-slate-800 relative">
+      <li class="plasma-panel reg-marks plasma-panel-hover p-6 rounded-lg border border-slate-800 relative">
         <div class="flex items-center justify-between mb-4">
-          <div class="w-12 h-12 rounded-xl bg-[#00e5ff]/15 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] font-bold text-lg brand-font">
+          <div class="w-12 h-12 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] font-bold text-lg font-mono">
             03
           </div>
-          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Step Three</span>
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">3&ndash;5 business days</span>
         </div>
-        <h3 class="text-xl font-bold text-white mb-2 brand-font">Cutting & Fabrication</h3>
+        <h3 class="text-xl font-bold text-white mb-2 brand-font">Cutting &amp; Fabrication</h3>
         <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
           Our CNC plasma cuts each part with tight kerf control, followed by deburring, welding and finishing as required.
         </p>
-      </div>
+      </li>
 
       <!-- Step 4 -->
-      <div class="plasma-panel p-6 rounded-2xl border border-slate-800 relative">
+      <li class="plasma-panel reg-marks plasma-panel-hover p-6 rounded-lg border border-slate-800 relative">
         <div class="flex items-center justify-between mb-4">
-          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg brand-font">
+          <div class="w-12 h-12 rounded-md bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-lg font-mono">
             04
           </div>
-          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Step Four</span>
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Collect or deliver</span>
         </div>
         <h3 class="text-xl font-bold text-white mb-2 brand-font">Delivery / Pickup</h3>
         <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
           Components are quality checked, finished to your drawing, packed securely, and dispatched or ready for workshop collection.
         </p>
-      </div>
+      </li>
 
-    </div>
+    </ol>
 
     <!-- Deposit & Terms Note -->
-    <p class="mt-10 text-center text-sm text-slate-400 max-w-2xl mx-auto leading-relaxed">
+    <p class="mt-10 text-sm text-slate-400 max-w-2xl leading-relaxed">
       Once you approve the drawings and quote, a deposit or upfront payment (as stated on your quote) confirms your order before material is purchased or cutting begins.
       All work is carried out under our <a href="terms.html" class="text-[#00e5ff] font-semibold hover:underline">Terms &amp; Conditions of Trade</a>.
     </p>
@@ -649,20 +714,20 @@
   <!-- ================================================================= -->
   <!-- INTERACTIVE QUOTE REQUEST FORM                                    -->
   <!-- ================================================================= -->
-  <section id="quote" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="plasma-panel p-8 sm:p-12 rounded-3xl border border-slate-800 relative shadow-2xl shadow-black/80">
-      
-      <!-- Top Accent Bar -->
-      <div class="w-20 h-1.5 bg-gradient-to-r from-[#00e5ff] to-[#0284c7] rounded-full mx-auto mb-8"></div>
+  <section id="quote" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 scroll-mt-20">
 
-      <div class="text-center mb-10">
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight brand-font mb-3">
-          Request An Instant Quote
-        </h2>
-        <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
-          Send us your file or project details. We review files quickly and return a clear, competitive quote.
-        </p>
-      </div>
+    <div class="max-w-3xl mb-12">
+      <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">Get a Quote</span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font mb-4 leading-tight">
+        Request a Quote
+      </h2>
+      <p class="text-slate-400 text-base sm:text-lg">
+        Send us your file or project details. We review every file ourselves and usually reply with a clear, competitive quote within 1 business day.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+    <div class="lg:col-span-8 plasma-panel reg-marks p-6 sm:p-10 rounded-lg border border-slate-800 relative shadow-2xl shadow-black/60">
 
       <form id="quote-form" class="space-y-6">
         
@@ -677,7 +742,7 @@
               id="name" 
               name="name" 
               required 
-              class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
+              class="w-full px-4 py-3 rounded-md bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
               placeholder="e.g. Johan van der Merwe" 
             />
           </div>
@@ -691,7 +756,7 @@
               id="email" 
               name="email" 
               required 
-              class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
+              class="w-full px-4 py-3 rounded-md bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
               placeholder="johan@company.co.za" 
             />
           </div>
@@ -705,7 +770,7 @@
               id="phone" 
               name="phone" 
               required 
-              class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
+              class="w-full px-4 py-3 rounded-md bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
               placeholder="+27 82 123 4567" 
             />
           </div>
@@ -720,7 +785,7 @@
             id="service-type" 
             name="service-type" 
             required 
-            class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm"
+            class="w-full px-4 py-3 rounded-md bg-slate-900/90 border border-slate-700/80 text-white focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm"
           >
             <option value="cnc-cutting">CNC Plasma Cutting (Direct from DXF / Vector)</option>
             <option value="cad-file-prep">CAD File Prep & Vectorization (Design / File Cleanup)</option>
@@ -735,7 +800,7 @@
             CAD / DXF Drawings or Sketches
           </label>
           
-          <div id="file-dropzone" class="upload-dropzone rounded-2xl p-6 text-center cursor-pointer relative">
+          <div id="file-dropzone" class="upload-dropzone rounded-lg p-6 text-center cursor-pointer relative">
             <input 
               type="file" 
               id="dxf-file-input" 
@@ -745,7 +810,7 @@
             />
             
             <div id="dropzone-prompt" class="flex flex-col items-center justify-center space-y-2 pointer-events-none">
-              <div class="w-12 h-12 rounded-xl bg-[#00e5ff]/10 border border-[#00e5ff]/30 text-[#00e5ff] flex items-center justify-center">
+              <div class="w-12 h-12 rounded-md bg-[#00e5ff]/10 border border-[#00e5ff]/30 text-[#00e5ff] flex items-center justify-center">
                 <!-- Upload Cloud / Document Icon -->
                 <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
@@ -780,7 +845,7 @@
             name="project-details" 
             rows="4" 
             required 
-            class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
+            class="w-full px-4 py-3 rounded-md bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-500 focus:outline-none focus:border-[#00e5ff] focus:ring-1 focus:ring-[#00e5ff] transition-colors text-sm" 
             placeholder="Please specify material type (e.g. Mild Steel 5mm, 304 Stainless 3mm), quantity needed, deburring or welding requirements, and target timeline..."
           ></textarea>
         </div>
@@ -819,7 +884,7 @@
         <!-- Submit Button in Electric Blue -->
         <button
           type="submit" 
-          class="btn-plasma-primary w-full py-4 rounded-xl text-base font-bold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
+          class="btn-plasma-primary w-full py-4 rounded-md text-base font-bold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
         >
           <span>Submit Quote Request</span>
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -828,12 +893,67 @@
         </button>
 
         <p class="text-center text-xs text-slate-400">
-          Typical response within 1 business day. Confidentiality guaranteed.
+          Prefer to chat? <a href="https://wa.me/27614936965?text=Hi%20ArcForge%20Designs%2C%20I%27d%20like%20a%20quote%20for%20some%20metal%20parts." target="_blank" rel="noopener" class="text-[#00e5ff] font-semibold hover:underline">WhatsApp us</a> or call <a href="tel:+27614936965" class="text-[#00e5ff] font-semibold hover:underline">+27 61 493 6965</a>. Your files are only used to quote and make your parts.
         </p>
 
       </form>
     </div>
+
+    <!-- Sidebar: what happens next + direct contact -->
+    <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
+      <div class="plasma-panel p-6 rounded-lg border border-slate-800">
+        <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-slate-400 mb-5">What happens next</h3>
+        <ol class="space-y-5">
+          <li class="flex gap-4">
+            <span class="w-7 h-7 shrink-0 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 text-[#00e5ff] font-mono text-xs font-bold flex items-center justify-center">1</span>
+            <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-white">We check your file</strong> and nest the parts on the sheet to keep material cost down.</p>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-7 h-7 shrink-0 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 text-[#00e5ff] font-mono text-xs font-bold flex items-center justify-center">2</span>
+            <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-white">You get a written quote</strong> with price and lead time, usually within 1 business day.</p>
+          </li>
+          <li class="flex gap-4">
+            <span class="w-7 h-7 shrink-0 rounded-md bg-[#00e5ff]/15 border border-[#00e5ff]/30 text-[#00e5ff] font-mono text-xs font-bold flex items-center justify-center">3</span>
+            <p class="text-sm text-slate-300 leading-relaxed"><strong class="text-white">Approve and we cut.</strong> A deposit or upfront payment (as stated on your quote) confirms the order.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="plasma-panel p-6 rounded-lg border border-slate-800">
+        <h3 class="font-mono text-xs font-semibold uppercase tracking-widest text-slate-400 mb-5">Talk to us directly</h3>
+        <ul class="space-y-4 text-sm">
+          <li>
+            <a href="https://wa.me/27614936965?text=Hi%20ArcForge%20Designs%2C%20I%27d%20like%20a%20quote%20for%20some%20metal%20parts." target="_blank" rel="noopener" class="flex items-center gap-3 text-slate-300 hover:text-[#00e5ff] transition-colors">
+              <svg class="w-5 h-5 shrink-0 text-[#00e5ff]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              <span>WhatsApp <span class="text-slate-400">+27 61 493 6965</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+27614936965" class="flex items-center gap-3 text-slate-300 hover:text-[#00e5ff] transition-colors">
+              <svg class="w-5 h-5 shrink-0 text-[#00e5ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>Call <span class="text-slate-400">+27 61 493 6965</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:gean@arcforgedesigns.co.za" class="flex items-center gap-3 text-slate-300 hover:text-[#00e5ff] transition-colors break-all">
+              <svg class="w-5 h-5 shrink-0 text-[#00e5ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>gean@arcforgedesigns.co.za</span>
+            </a>
+          </li>
+          <li>
+            <!-- Address-only Maps search (the Google Business Profile pin is wrong, so don't link to the profile until it's fixed) -->
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=15%20Colman%20Way%2C%20Macassar%2C%20Somerset%20West%2C%207130%2C%20South%20Africa" target="_blank" rel="noopener" class="flex items-start gap-3 text-slate-300 hover:text-[#00e5ff] transition-colors">
+              <svg class="w-5 h-5 shrink-0 text-[#00e5ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Workshop <span class="text-slate-400">15 Colman Way, Macassar, Somerset West</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+    </div>
   </section>
+
+  </main>
 
   <!-- ================================================================= -->
   <!-- FOOTER                                                            -->
@@ -846,7 +966,7 @@
         <!-- Col 1: Brand & Domain Reference -->
         <div class="md:col-span-2 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center text-[#00e5ff]">
+            <div class="w-9 h-9 rounded-md bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center text-[#00e5ff]">
               <svg class="w-5 h-5 text-[#00e5ff]" viewBox="0 0 511.93399 525.23798" xmlns="http://www.w3.org/2000/svg">
                 <g transform="translate(130.06667,84.764469)">
                   <path fill="currentColor" d="M 23.096265,-59.764311 -105.06646,42.503866 V 276.89111 L 126.33337,415.47335 356.86711,277.40116 V 42.629439 L 229.27076,-59.764311 Z m 13.018843,40.12727 H 216.42865 l 84.1499,65.220825 H 142.9706 l -0.11679,238.345656 h 43.44283 V 181.10471 h 57.6802 l 21.78833,-38.58008 H 186.29664 V 84.830481 l 101.01192,-0.04599 28.83183,-31.867306 V 254.97565 L 126.33337,368.53719 -47.313391,265.57397 c 9.061509,-0.0467 18.123307,-0.009 27.184904,-0.0202 L 93.055819,45.583781 H 48.378442 C 10.695379,114.47651 -25.060972,184.38085 -64.320622,252.38976 V 59.999438 Z m 68.556022,65.220822 -23.706563,46.874141 23.213053,67.436708 -59.969982,0.16278 -19.800342,39.93968 92.973134,0.27492 15.72307,35.76785 v 1.05833 -118.8067 z M 21.170801,294.09109 126.33337,357.46604 231.29854,294.09109 Z" />
@@ -863,7 +983,7 @@
           <address class="not-italic space-y-2.5 text-xs sm:text-sm text-slate-400">
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              <span>15 Colman Way, Macassar, Somerset West, 7130</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=15%20Colman%20Way%2C%20Macassar%2C%20Somerset%20West%2C%207130%2C%20South%20Africa" target="_blank" rel="noopener" class="hover:text-[#00e5ff] transition-colors">15 Colman Way, Macassar, Somerset West, 7130</a>
             </div>
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
@@ -872,10 +992,6 @@
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               <a href="mailto:gean@arcforgedesigns.co.za" class="hover:text-[#00e5ff] transition-colors break-all">gean@arcforgedesigns.co.za</a>
-            </div>
-            <div class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
-              <a href="https://arcforgedesigns.co.za" target="_blank" rel="noopener noreferrer" class="text-[#00e5ff] hover:underline font-semibold">arcforgedesigns.co.za</a>
             </div>
           </address>
         </div>
@@ -887,13 +1003,14 @@
             <li><a href="#services" class="hover:text-[#00e5ff] transition-colors">CNC Plasma Cutting</a></li>
             <li><a href="#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities & Tolerances</a></li>
             <li><a href="gallery.html" class="hover:text-[#00e5ff] transition-colors">Project Gallery</a></li>
+            <li><a href="cut-your-own.html" class="hover:text-[#00e5ff] transition-colors">Try the Virtual CNC Table</a></li>
             <li><a href="#how-it-works" class="hover:text-[#00e5ff] transition-colors">Ordering Process</a></li>
             <li><a href="about.html" class="hover:text-[#00e5ff] transition-colors">About Us</a></li>
             <li><a href="#quote" class="hover:text-[#00e5ff] transition-colors">Request a Quote</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Legal, Social Links & Footer Theme Switcher -->
+        <!-- Col 3: Legal & Social Links -->
         <div>
           <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Connect & Legal</h4>
           <ul class="space-y-2.5 text-xs text-slate-400 font-medium mb-6">
@@ -903,7 +1020,7 @@
           </ul>
           
           <!-- Social Icons -->
-          <div class="flex items-center space-x-3 text-slate-400 mb-6">
+          <div class="flex items-center space-x-3 text-slate-400">
             <!-- WhatsApp -->
             <a href="https://wa.me/27614936965" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-[#00e5ff] hover:border-[#00e5ff]/50 transition-colors">
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
@@ -916,24 +1033,6 @@
             <a href="https://www.facebook.com/profile.php?id=61596401173406" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-[#00e5ff] hover:border-[#00e5ff]/50 transition-colors">
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.667 5H18V0h-3.808C10.595 0 9 1.583 9 4.615V8z"/></svg>
             </a>
-          </div>
-
-          <!-- Footer Appearance Toggle Button -->
-          <div class="flex items-center gap-2 text-xs text-slate-400">
-            <span>Theme:</span>
-            <button 
-              type="button" 
-              class="theme-toggle-btn !w-7 !h-7 !p-1 text-xs" 
-              aria-label="Toggle theme (Light / Dark)"
-              title="Toggle theme (Light / Dark)"
-            >
-              <svg class="sun-icon w-3.5 h-3.5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-              </svg>
-              <svg class="moon-icon w-3.5 h-3.5 hidden text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-              </svg>
-            </button>
           </div>
 
         </div>
@@ -960,7 +1059,7 @@
   <!-- ================================================================= -->
   <div 
     id="toast-notification" 
-    class="hidden-toast fixed bottom-6 right-6 z-50 max-w-sm w-full bg-slate-900 border border-[#00e5ff]/40 shadow-2xl shadow-black/80 rounded-2xl p-4 flex items-start gap-3"
+    class="hidden-toast fixed bottom-6 right-6 z-50 max-w-sm w-full bg-slate-900 border border-[#00e5ff]/40 shadow-2xl shadow-black/80 rounded-lg p-4 flex items-start gap-3"
   >
     <div id="toast-icon" class="w-8 h-8 rounded-lg bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center shrink-0 mt-0.5">
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

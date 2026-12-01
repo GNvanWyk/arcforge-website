@@ -4,6 +4,9 @@ tailwind.config = {
   darkMode: 'class',
   theme: {
     extend: {
+      fontFamily: {
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+      },
       colors: {
         plasma: {
           300: '#70f8ff',

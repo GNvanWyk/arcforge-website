@@ -12,8 +12,12 @@
   <meta property="og:title" content="FAQ: Quotes, Deposits &amp; Turnaround | ArcForge Designs" />
   <meta property="og:description" content="Answers to common questions about quotes, deposits, turnaround, collection, finishing and file ownership when you order plasma cutting from ArcForge Designs." />
   <meta property="og:url" content="https://arcforgedesigns.co.za/faq" />
-  <meta property="og:image" content="https://arcforgedesigns.co.za/logo-full.svg" />
-  <meta property="og:image:alt" content="ArcForge Designs logo" />
+  <meta property="og:image" content="https://arcforgedesigns.co.za/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ArcForge Designs CNC plasma table cutting a steel plate, with the ArcForge Designs logo" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Favicon (brand mark, theme-aware via prefers-color-scheme) -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -31,8 +35,6 @@
 <body class="bg-[#0b1015] text-slate-100 min-h-screen selection:bg-[#00e5ff] selection:text-slate-950 relative overflow-x-hidden antialiased metal-grid-bg">
 
   <!-- Ambient Plasma Glow Lighting (toned down for a reading page) -->
-  <div class="plasma-ambient top-0 left-1/3 w-[600px] h-[600px] bg-[#00e5ff]/10 animate-plasma-torch"></div>
-  <div class="plasma-ambient top-[40rem] right-[-100px] w-[500px] h-[500px] bg-[#0284c7]/10"></div>
 
   <!-- ================================================================= -->
   <!-- HEADER / NAVIGATION                                              -->
@@ -43,7 +45,7 @@
 
         <!-- Business Logo -->
         <a href="index.html" class="flex items-center gap-3 group">
-          <div class="w-14 h-14 rounded-xl bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center shadow-lg shadow-[#00e5ff]/20 group-hover:scale-105 group-hover:border-[#00e5ff] transition-all duration-300">
+          <div class="w-14 h-14 rounded-md bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center shadow-lg shadow-[#00e5ff]/20 group-hover:scale-105 group-hover:border-[#00e5ff] transition-all duration-300">
             <!-- ArcForge Designs Brand Mark -->
             <svg class="w-9 h-9 text-[#00e5ff] drop-shadow-[0_0_6px_rgba(0,240,255,0.7)]" viewBox="0 0 511.93399 525.23798" xmlns="http://www.w3.org/2000/svg">
               <g transform="translate(130.06667,84.764469)">
@@ -61,7 +63,6 @@
 
         <!-- Desktop Navigation Links -->
         <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-          <a href="index.html" class="hover:text-[#00e5ff] transition-colors">Home</a>
           <a href="index.html#services" class="hover:text-[#00e5ff] transition-colors">Services</a>
           <a href="index.html#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities</a>
           <a href="index.html#how-it-works" class="hover:text-[#00e5ff] transition-colors">How It Works</a>
@@ -130,7 +131,6 @@
 
     <!-- Mobile Dropdown Navigation Drawer -->
     <div id="mobile-menu" class="hidden md:hidden bg-[#0b1015]/98 border-b border-slate-800 backdrop-blur-2xl px-4 pt-3 pb-6 space-y-3">
-      <a href="index.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Home</a>
       <a href="index.html#services" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Services</a>
       <a href="index.html#capabilities" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Capabilities</a>
       <a href="index.html#how-it-works" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">How It Works</a>
@@ -159,7 +159,7 @@
         <span class="text-slate-300" aria-current="page">FAQ</span>
       </nav>
 
-      <span class="text-xs font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">ArcForge Designs &bull; Help</span>
+      <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">ArcForge Designs &bull; Help</span>
       <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white brand-font leading-[1.1] mb-4">
         Frequently Asked Questions
       </h1>
@@ -172,7 +172,7 @@
     <!-- FAQ                                                               -->
     <!-- ================================================================= -->
     <div class="px-4 sm:px-6 lg:px-8 max-w-[52rem] mx-auto pb-24">
-      <div class="plasma-panel rounded-3xl px-5 py-8 sm:px-10 sm:py-10 lg:px-12 lg:py-12">
+      <div class="plasma-panel rounded-lg px-5 py-8 sm:px-10 sm:py-10 lg:px-12 lg:py-12">
 
         <!-- Getting a Quote -->
         <section id="getting-a-quote" aria-labelledby="faq-quote" class="scroll-mt-28">
@@ -181,8 +181,8 @@
             <span>Getting a Quote</span>
           </h2>
           <div class="space-y-3">
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>What files do you need from me?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -191,8 +191,8 @@
                 <p>Design revisions or file clean-ups requested after final sign-off incur additional CAD/nesting fees. You can send your files through our <a href="index.html#quote" class="text-[#00e5ff] font-semibold hover:underline">quote form</a>.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>How long is a quote valid for?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -201,8 +201,8 @@
                 <p>A quotation is deemed accepted once you confirm in writing (email, WhatsApp or signature) and pay the deposit or full payment required on the quotation.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Can you help if I don&rsquo;t have a CAD/DXF file?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -221,8 +221,8 @@
             <span>Payment &amp; Deposits</span>
           </h2>
           <div class="space-y-3">
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Do you require a deposit?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -233,8 +233,8 @@
                 <p>Once a deposit or upfront payment has been made, the order is confirmed and the payment is non-refundable, as it secures materials and workshop time. Only if you cancel before material has been cut, we will deduct the cost of materials and work already committed from the payment and refund any remainder at our discretion.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>What payment methods do you accept?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -242,8 +242,8 @@
                 <p>The balance is paid via EFT, and bank details are provided on the quotation and invoice. No goods are released from the workshop until cleared funds reflect in the ArcForge Designs bank account.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>When does work actually start on my order?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -261,8 +261,8 @@
             <span>Turnaround &amp; Collection</span>
           </h2>
           <div class="space-y-3">
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>How long does a typical job take?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -271,8 +271,8 @@
                 <p>Circumstances beyond our reasonable control, such as load-shedding, supplier shortages, extreme weather, civil unrest or equipment failure, can also affect lead times. We will let you know as soon as reasonably possible.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Do you deliver, or is it collection only?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -280,8 +280,8 @@
                 <p>Both. Collection is by appointment at the ArcForge workshop upon completion notice. Delivery can be arranged at an additional fee on request.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>What happens if I don&rsquo;t collect my order on time?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -299,8 +299,8 @@
             <span>Materials &amp; Finishing</span>
           </h2>
           <div class="space-y-3">
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>What materials and thicknesses can you cut?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -312,11 +312,11 @@
                   <li><strong class="text-white">Aluminium:</strong> 3mm &ndash; 16mm (20mm edge start only)</li>
                   <li><strong class="text-white">Tread (checkered) plate:</strong> 3mm &ndash; 20mm</li>
                 </ul>
-                <p>Custom stock gauges are available on request. Parts are cut to standard CNC thermal plasma tolerances appropriate to plate thickness. See our <a href="index.html#capabilities" class="text-[#00e5ff] font-semibold hover:underline">capabilities</a> for more detail.</p>
+                <p>Other plate thicknesses are available on request. Parts are cut to standard CNC thermal plasma tolerances appropriate to plate thickness. See our <a href="index.html#capabilities" class="text-[#00e5ff] font-semibold hover:underline">capabilities</a> for more detail.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Is deburring or finishing included?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -325,8 +325,8 @@
                 <p>Standard dross, mill scale, minor edge bevel and pierce marks are inherent to the plasma cutting process and are not defects.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Do you do welding as well as cutting?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -344,8 +344,8 @@
             <span>Ownership &amp; Files</span>
           </h2>
           <div class="space-y-3">
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Who owns the offcuts and scrap material?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -353,8 +353,8 @@
                 <p>Quotations are calculated on the physical material footprint of the ordered components only. Unless you explicitly purchase the full raw sheet footprint, standard offcuts and skeleton scrap remain the property of ArcForge Designs.</p>
               </div>
             </details>
-            <details class="group rounded-xl bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
-              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
+            <details class="group rounded-md bg-slate-900/60 border border-slate-800 open:border-[#00e5ff]/40">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-base font-semibold text-white rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00e5ff]">
                 <span>Do you keep my design files, and for how long?</span>
                 <svg class="w-5 h-5 shrink-0 text-[#00e5ff] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
               </summary>
@@ -371,7 +371,7 @@
       <!-- Terms link + CTA -->
       <div class="terms-cta mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
         <p class="text-sm text-slate-400">For full details, see our <a href="terms.html" class="text-[#00e5ff] font-semibold hover:underline">Terms &amp; Conditions of Trade</a>.</p>
-        <a href="index.html#quote" class="btn-plasma-primary w-full sm:w-auto px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider text-center shrink-0">
+        <a href="index.html#quote" class="btn-plasma-primary w-full sm:w-auto px-6 py-3 rounded-md text-sm font-bold uppercase tracking-wider text-center shrink-0">
           Request a Quote &rarr;
         </a>
       </div>
@@ -390,7 +390,7 @@
         <!-- Col 1: Brand & Domain Reference -->
         <div class="md:col-span-2 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center text-[#00e5ff]">
+            <div class="w-9 h-9 rounded-md bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center text-[#00e5ff]">
               <svg class="w-5 h-5 text-[#00e5ff]" viewBox="0 0 511.93399 525.23798" xmlns="http://www.w3.org/2000/svg">
                 <g transform="translate(130.06667,84.764469)">
                   <path fill="currentColor" d="M 23.096265,-59.764311 -105.06646,42.503866 V 276.89111 L 126.33337,415.47335 356.86711,277.40116 V 42.629439 L 229.27076,-59.764311 Z m 13.018843,40.12727 H 216.42865 l 84.1499,65.220825 H 142.9706 l -0.11679,238.345656 h 43.44283 V 181.10471 h 57.6802 l 21.78833,-38.58008 H 186.29664 V 84.830481 l 101.01192,-0.04599 28.83183,-31.867306 V 254.97565 L 126.33337,368.53719 -47.313391,265.57397 c 9.061509,-0.0467 18.123307,-0.009 27.184904,-0.0202 L 93.055819,45.583781 H 48.378442 C 10.695379,114.47651 -25.060972,184.38085 -64.320622,252.38976 V 59.999438 Z m 68.556022,65.220822 -23.706563,46.874141 23.213053,67.436708 -59.969982,0.16278 -19.800342,39.93968 92.973134,0.27492 15.72307,35.76785 v 1.05833 -118.8067 z M 21.170801,294.09109 126.33337,357.46604 231.29854,294.09109 Z" />
@@ -407,7 +407,7 @@
           <address class="not-italic space-y-2.5 text-xs sm:text-sm text-slate-400">
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              <span>15 Colman Way, Macassar, Somerset West, 7130</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=15%20Colman%20Way%2C%20Macassar%2C%20Somerset%20West%2C%207130%2C%20South%20Africa" target="_blank" rel="noopener" class="hover:text-[#00e5ff] transition-colors">15 Colman Way, Macassar, Somerset West, 7130</a>
             </div>
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
@@ -416,10 +416,6 @@
             <div class="flex items-start gap-2.5">
               <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               <a href="mailto:gean@arcforgedesigns.co.za" class="hover:text-[#00e5ff] transition-colors break-all">gean@arcforgedesigns.co.za</a>
-            </div>
-            <div class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 mt-0.5 text-[#00e5ff] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
-              <a href="https://arcforgedesigns.co.za" target="_blank" rel="noopener noreferrer" class="text-[#00e5ff] hover:underline font-semibold">arcforgedesigns.co.za</a>
             </div>
           </address>
         </div>
@@ -431,13 +427,14 @@
             <li><a href="index.html#services" class="hover:text-[#00e5ff] transition-colors">CNC Plasma Cutting</a></li>
             <li><a href="index.html#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities & Tolerances</a></li>
             <li><a href="gallery.html" class="hover:text-[#00e5ff] transition-colors">Project Gallery</a></li>
+            <li><a href="cut-your-own.html" class="hover:text-[#00e5ff] transition-colors">Try the Virtual CNC Table</a></li>
             <li><a href="index.html#how-it-works" class="hover:text-[#00e5ff] transition-colors">Ordering Process</a></li>
             <li><a href="about.html" class="hover:text-[#00e5ff] transition-colors">About Us</a></li>
             <li><a href="index.html#quote" class="hover:text-[#00e5ff] transition-colors">Request a Quote</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Legal, Social Links & Footer Theme Switcher -->
+        <!-- Col 3: Legal & Social Links -->
         <div>
           <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Connect & Legal</h4>
           <ul class="space-y-2.5 text-xs text-slate-400 font-medium mb-6">
@@ -447,7 +444,7 @@
           </ul>
 
           <!-- Social Icons -->
-          <div class="flex items-center space-x-3 text-slate-400 mb-6">
+          <div class="flex items-center space-x-3 text-slate-400">
             <!-- WhatsApp -->
             <a href="https://wa.me/27614936965" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-[#00e5ff] hover:border-[#00e5ff]/50 transition-colors">
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
@@ -460,24 +457,6 @@
             <a href="https://www.facebook.com/profile.php?id=61596401173406" target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-[#00e5ff] hover:border-[#00e5ff]/50 transition-colors">
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.667 5H18V0h-3.808C10.595 0 9 1.583 9 4.615V8z"/></svg>
             </a>
-          </div>
-
-          <!-- Footer Appearance Toggle Button -->
-          <div class="flex items-center gap-2 text-xs text-slate-400">
-            <span>Theme:</span>
-            <button
-              type="button"
-              class="theme-toggle-btn !w-7 !h-7 !p-1 text-xs"
-              aria-label="Toggle theme (Light / Dark)"
-              title="Toggle theme (Light / Dark)"
-            >
-              <svg class="sun-icon w-3.5 h-3.5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-              </svg>
-              <svg class="moon-icon w-3.5 h-3.5 hidden text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-              </svg>
-            </button>
           </div>
 
         </div>
