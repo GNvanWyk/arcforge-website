@@ -30,6 +30,8 @@ npx wrangler pages deploy . --project-name=arcforge-website
 
 Since there's no build pipeline, edits to `index.html`/`styles.css`/`script.js` are visible on refresh — no compile step.
 
+**Cache busting:** Cloudflare lets browsers keep CSS/JS for 4 hours (`max-age=14400`), while HTML is re-checked on every visit. So every page links its local CSS/JS with a version query (`styles.css?v=rev1`, `script.js?v=rev1`, `tailwind-config.js?v=rev1`, `cnc-sim.js?v=rev1`, `cnc-draw.js?v=rev1`). **Whenever you change any of those files, bump the `?v=` value on all seven pages in the same commit** (e.g. `?v=rev1` → `?v=rev1-2`), or returning visitors will get new HTML with the old CSS/JS for up to 4 hours.
+
 ## Versions (V1 / REV1)
 
 Named site versions are git tags pushed to GitHub (`origin`):
@@ -44,11 +46,15 @@ git checkout main && git pull
 # Make every file match V1 (files added in REV1, e.g. og-image.jpg, are deleted),
 # but keep this CLAUDE.md so the version notes survive
 git restore --source=V1 --staged --worktree -- . ':(exclude)CLAUDE.md'
+# V1's pages link styles.css/script.js without a version, so browsers could keep
+# serving REV1's cached CSS/JS. Give V1's links their own version:
+perl -pi -e 's/(href|src)="(styles\.css|script\.js|tailwind-config\.js|cnc-sim\.js|cnc-draw\.js)"/$1="$2?v=v1"/g' *.html
+git add -A
 git commit -m "Revert site to V1"
 git push origin main            # Cloudflare Pages then deploys it to production
 ```
 
-To go back to REV1, run the same commands with `--source=REV1` and the message "Restore REV1". This adds a new commit rather than rewriting history, so nothing is lost and either version can be restored at any time. After a revert, the Architecture notes below describe REV1 and won't match the files; tell the user that.
+To go back to REV1, run the same commands with `--source=REV1`, `?v=rev1-restored` in the `perl` line and the message "Restore REV1", so browsers drop V1's cached files. (The `REV1` tag points at the commit just before the `?v=` links were added, so its pages link the files without a version; the `perl` line adds it.) This adds a new commit rather than rewriting history, so nothing is lost and either version can be restored at any time. After a revert, the Architecture notes below describe REV1 and won't match the files; tell the user that.
 
 For an instant, temporary switch without git, use Cloudflare Dashboard → Workers & Pages → arcforge-website → Deployments → pick the deployment for that version → **Rollback to this deployment**. The next push to `main` deploys over it again.
 
