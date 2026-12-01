@@ -158,27 +158,75 @@
         <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight brand-font">
           Fabrication & Cutting Gallery
         </h1>
-        <p class="text-slate-400 mt-2 text-sm sm:text-base">Sample cuts, decorative screens, mechanical brackets, and welded fabrications.</p>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">Real jobs from our Somerset West workshop: on-the-table cuts, client parts and structural work.</p>
       </div>
 
-      <!-- Coming Soon Placeholder (replace with gallery items once project photos are ready) -->
-      <div class="plasma-panel rounded-3xl border border-slate-800 px-6 py-16 sm:px-12 sm:py-20 text-center">
-        <div class="mx-auto w-20 h-20 rounded-2xl bg-[#00e5ff]/10 border border-[#00e5ff]/30 flex items-center justify-center text-[#00e5ff] shadow-lg shadow-[#00e5ff]/10 mb-8">
-          <!-- Camera Icon -->
-          <svg class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-          </svg>
-        </div>
+      <!-- Project Photos (photos live in /gallery, resized to 1600px on the long edge) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
 
-        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-[11px] font-semibold uppercase tracking-widest text-slate-300 mb-5">
-          <span class="w-2 h-2 rounded-full bg-[#00e5ff] animate-pulse"></span>
-          Coming soon
-        </span>
+        <!-- Project: Plasma cutting a plate (in action) -->
+        <figure class="gallery-item plasma-panel rounded-2xl border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-[3/4] bg-slate-900">
+            <img src="gallery/plasma-cutting-plate.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+                 alt="CNC plasma gantry cutting a steel plate on the water table, with sparks flying from the torch"
+                 class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <figcaption class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">In Action</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Plate Cutting on the Table</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">Our CNC plasma table mid-cut on a steel plate, with the water bed catching the sparks and dross.</p>
+          </figcaption>
+        </figure>
 
-        <h2 class="text-2xl sm:text-3xl font-bold text-white brand-font mb-4">Our project photos are on their way</h2>
-        <p class="max-w-xl mx-auto text-slate-400 text-sm sm:text-base leading-relaxed mb-10">
-          We haven't uploaded any images yet. We're photographing finished parts and fabrications in the workshop and will add them here soon. In the meantime, send us your drawing and we'll get a quote back to you.
+        <!-- Project: Gussets & brackets for a client -->
+        <figure class="gallery-item plasma-panel rounded-2xl border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-[3/4] bg-slate-900">
+            <img src="gallery/gussets-brackets-sheet.jpg" width="900" height="1600" loading="lazy" decoding="async"
+                 alt="Steel sheet on the CNC plasma table with nested gussets, triangular brackets and drilled base plates cut out"
+                 class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <figcaption class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Client Parts</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Gussets &amp; Brackets</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">A full sheet of gussets, brackets and base plates with bolt holes, nested to keep material waste down.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Project: Rectangular cut-out in a steel channel (centred on its own row at the 2-column size) -->
+        <figure class="gallery-item sm:col-span-2 sm:w-full sm:max-w-sm sm:mx-auto lg:col-span-1 lg:max-w-none plasma-panel rounded-2xl border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-[3/4] bg-slate-900">
+            <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
+                 alt="Plasma torch above a steel channel with a clean rectangular hole cut through its face"
+                 class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <figcaption class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Structural</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Channel Cut-Out</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">A square-cornered rectangular opening cut straight into a steel channel on the table.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Nesting offcut skeletons (landscape, last and full row) -->
+        <figure class="gallery-item sm:col-span-2 lg:col-span-3 plasma-panel rounded-2xl border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-video lg:aspect-[5/2] bg-slate-900">
+            <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
+                 alt="Two steel sheet offcuts left after nesting and cutting parts, showing a geometric pattern of triangle and circle cut-outs, leaning against a brick wall"
+                 class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <figcaption class="p-5">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Offcut</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Nesting Offcuts</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">The sheet skeletons left over after nesting and cutting a batch of parts.</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <!-- More Projects / Quote CTA -->
+      <div class="plasma-panel rounded-3xl border border-slate-800 px-6 py-12 sm:px-12 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white brand-font mb-4">Got a part in mind?</h2>
+        <p class="max-w-xl mx-auto text-slate-400 text-sm sm:text-base leading-relaxed mb-8">
+          We're adding more projects as we photograph them. Send us your drawing and we'll get a quote back to you.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
