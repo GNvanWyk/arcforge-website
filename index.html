@@ -64,16 +64,16 @@
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="tailwind-config.js?v=rev1"></script>
+  <script src="tailwind-config.js?v=rev1-2"></script>
 
   <!-- Custom Accents & Electric Plasma Blue Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=rev1" />
+  <link rel="stylesheet" href="styles.css?v=rev1-2" />
 
   <!-- Interactive JavaScript Handlers -->
-  <script src="script.js?v=rev1" defer></script>
+  <script src="script.js?v=rev1-2" defer></script>
 
   <!-- Virtual CNC plasma table (hero animation + live terminal readout) -->
-  <script src="cnc-sim.js?v=rev1" defer></script>
+  <script src="cnc-sim.js?v=rev1-2" defer></script>
   <!-- Cloudflare Turnstile (quote form security check) -->
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
@@ -460,49 +460,73 @@
           <span class="eyebrow text-sm sm:text-base font-bold uppercase tracking-widest text-[#00e5ff] mb-3 block">Recent Work</span>
           <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font leading-tight">Straight off the table</h2>
         </div>
-        <a href="gallery.html" class="inline-flex items-center text-sm font-bold text-[#00e5ff] hover:text-white uppercase tracking-wider group shrink-0">
-          <span>View the gallery</span>
-          <span class="ml-1 transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
-        </a>
+        <div class="flex items-center gap-5 shrink-0">
+          <a href="gallery.html" class="inline-flex items-center text-sm font-bold text-[#00e5ff] hover:text-white uppercase tracking-wider group">
+            <span>View the gallery</span>
+            <span class="ml-1 transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+          </a>
+          <!-- Carousel arrows (initWorkCarousel); they pause the slow spin, which resumes after a few idle seconds -->
+          <div class="flex items-center gap-2">
+            <button type="button" data-carousel-prev aria-controls="work-track" aria-label="Previous photo" class="btn-secondary-mode w-10 h-10 rounded-md flex items-center justify-center text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button type="button" data-carousel-next aria-controls="work-track" aria-label="Next photo" class="btn-secondary-mode w-10 h-10 rounded-md flex items-center justify-center text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
       </div>
 
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
-          <img src="gallery/plasma-cutting-plate.jpg" width="1080" height="1440" loading="lazy" decoding="async"
-               alt="CNC plasma torch mid-cut on a steel plate, sparks flying across the water table"
-               class="absolute inset-0 w-full h-full object-cover object-[50%_75%]" />
-          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
-            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">In action</span>
-            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Plate cutting</span>
-          </span>
-        </a>
-        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
-          <img src="gallery/gussets-brackets-sheet.jpg" width="900" height="1600" loading="lazy" decoding="async"
-               alt="Steel sheet with nested gussets, brackets and drilled base plates cut out"
-               class="absolute inset-0 w-full h-full object-cover" />
-          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
-            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Client parts</span>
-            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Gussets &amp; brackets</span>
-          </span>
-        </a>
-        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
-          <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
-               alt="Steel channel with a clean rectangular hole plasma cut through its face"
-               class="absolute inset-0 w-full h-full object-cover" />
-          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
-            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Structural</span>
-            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Channel cut-out</span>
-          </span>
-        </a>
-        <a href="gallery.html" class="work-tile group relative block aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
-          <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
-               alt="Steel sheet skeletons left after nesting, with a pattern of triangle and circle cut-outs"
-               class="absolute inset-0 w-full h-full object-cover" />
-          <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
-            <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Offcut</span>
-            <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Nesting skeletons</span>
-          </span>
-        </a>
+      <!-- Photo carousel: a horizontal scroll track that initWorkCarousel spins slowly and
+           loops (it appends hidden clones of the tiles). Without JS it's a plain swipeable strip. -->
+      <div role="region" aria-roledescription="carousel" aria-label="Recent work photos">
+        <div id="work-track" data-carousel-track class="no-scrollbar flex gap-4 overflow-x-auto">
+          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+            <img src="gallery/plasma-cutting-plate.jpg" width="1080" height="1440" loading="lazy" decoding="async"
+                 alt="CNC plasma torch mid-cut on a steel plate, sparks flying across the water table"
+                 class="absolute inset-0 w-full h-full object-cover object-[50%_75%]" />
+            <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+              <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Cut</span>
+              <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Plasma cutting</span>
+            </span>
+          </a>
+          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+            <img src="gallery/gussets-brackets-sheet.jpg" width="900" height="1600" loading="lazy" decoding="async"
+                 alt="Steel sheet with nested gussets, brackets and drilled base plates cut out"
+                 class="absolute inset-0 w-full h-full object-cover" />
+            <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+              <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Nest</span>
+              <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Nested parts</span>
+            </span>
+          </a>
+          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+            <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
+                 alt="Steel channel with a clean rectangular hole plasma cut through its face"
+                 class="absolute inset-0 w-full h-full object-cover" />
+            <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+              <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Cut-out</span>
+              <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Clean cut-outs</span>
+            </span>
+          </a>
+          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+            <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
+                 alt="Steel sheet skeletons left after nesting, with a pattern of triangle and circle cut-outs"
+                 class="absolute inset-0 w-full h-full object-cover" />
+            <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+              <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Skeleton</span>
+              <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">What&rsquo;s left over</span>
+            </span>
+          </a>
+          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+            <img src="gallery/pixel-heart-initials.jpg" width="1086" height="1448" loading="lazy" decoding="async"
+                 alt="Pixel-art steel heart with cut-out initials, standing on a welded steel foot"
+                 class="absolute inset-0 w-full h-full object-cover" />
+            <span class="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+              <span class="block font-mono text-[10px] uppercase tracking-widest text-[#38f5ff]">Finish</span>
+              <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">The finished piece</span>
+            </span>
+          </a>
+        </div>
       </div>
 
     </div>

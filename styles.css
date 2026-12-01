@@ -562,6 +562,17 @@ html.light .thk-bar {
   background: #e2e8f0;
 }
 
+/* Recent-work carousel track: scrolls sideways (initWorkCarousel spins it)
+   without showing a scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* Recent-work photo tiles: slow zoom on hover */
 .work-tile img {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);

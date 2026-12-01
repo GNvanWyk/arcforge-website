@@ -15,6 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTurnstile();
   initDynamicYear();
   initCutPaths();
+  initWorkCarousel();
 });
 
 /**
@@ -584,6 +585,124 @@ function runCutPath(path) {
   moveTo(0);
   path.classList.add('is-cut');
   setTimeout(pierce, 350);
+}
+
+/**
+ * Recent Work carousel (homepage). The track ([data-carousel-track]) is a
+ * sideways scroll strip that slowly spins and loops: the tiles are cloned once
+ * (clones hidden from screen readers and the tab order) and the position wraps
+ * when it has travelled one full set. The prev/next arrows glide one tile.
+ * Arrows, swipes, wheel scrolling and pointer presses pause the spin, and it
+ * resumes after IDLE_MS without interaction. It also holds still while the
+ * mouse is over the strip or a tile has keyboard focus, and doesn't spin at
+ * all under reduced motion (the arrows still work).
+ */
+function initWorkCarousel() {
+  const track = document.querySelector('[data-carousel-track]');
+  if (!track) return;
+  const originals = Array.from(track.children);
+  if (originals.length < 2) return;
+  const prevBtn = document.querySelector('[data-carousel-prev]');
+  const nextBtn = document.querySelector('[data-carousel-next]');
+
+  const SPEED = 28;      // px per second while spinning
+  const IDLE_MS = 6000;  // resume spinning after this long without interaction
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const STEP_MS = reduceMotion ? 0 : 600;
+
+  originals.forEach((tile) => {
+    const clone = tile.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    clone.setAttribute('tabindex', '-1');
+    clone.querySelectorAll('img').forEach((img) => { img.alt = ''; });
+    track.appendChild(clone);
+  });
+
+  let pos = 0;          // float position; scrollLeft may round it
+  let lastSet = 0;      // scrollLeft we last wrote, to tell our scrolling from the visitor's
+  let loopWidth = 0;    // width of one full set of tiles (incl. gaps)
+  let stepWidth = 0;    // one tile + gap
+  let anim = null;
+  let pausedUntil = 0;
+  let hovering = false;
+  let focused = false;
+  let visible = true;
+  let last = performance.now();
+
+  const measure = () => {
+    loopWidth = track.children[originals.length].offsetLeft - originals[0].offsetLeft;
+    stepWidth = originals[1].offsetLeft - originals[0].offsetLeft;
+  };
+  const wrap = (p) => {
+    if (!loopWidth) return p;
+    const w = p % loopWidth;
+    return w < 0 ? w + loopWidth : w;
+  };
+  const apply = () => {
+    track.scrollLeft = pos;
+    lastSet = track.scrollLeft;
+  };
+  const pause = () => { pausedUntil = performance.now() + IDLE_MS; };
+
+  const glide = (dir) => {
+    pause();
+    if (!stepWidth) return;
+    if (anim) { pos = anim.to; anim = null; }
+    pos = wrap(pos);
+    let target = (Math.round(pos / stepWidth) + dir) * stepWidth;
+    if (target < 0) { pos += loopWidth; target += loopWidth; }
+    if (!STEP_MS) { pos = wrap(target); apply(); return; }
+    anim = { from: pos, to: target, start: performance.now() };
+  };
+
+  const frame = (now) => {
+    const dt = Math.min(64, now - last);
+    last = now;
+    if (anim) {
+      const t = Math.min(1, (now - anim.start) / STEP_MS);
+      const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      pos = anim.from + (anim.to - anim.from) * eased;
+      if (t === 1) { pos = wrap(anim.to); anim = null; }
+      apply();
+    } else if (!reduceMotion && visible && !hovering && !focused && !document.hidden && now >= pausedUntil) {
+      pos = wrap(pos + (SPEED * dt) / 1000);
+      apply();
+    }
+    requestAnimationFrame(frame);
+  };
+
+  // The visitor scrolled the strip themselves (swipe, trackpad): follow them and pause
+  track.addEventListener('scroll', () => {
+    if (Math.abs(track.scrollLeft - lastSet) <= 2) return;
+    anim = null;
+    pause();
+    pos = track.scrollLeft;
+    if (loopWidth && pos >= loopWidth) { pos -= loopWidth; apply(); }
+    lastSet = track.scrollLeft;
+  }, { passive: true });
+
+  ['pointerdown', 'wheel', 'touchstart'].forEach((type) => {
+    track.addEventListener(type, pause, { passive: true });
+  });
+  track.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hovering = true; });
+  track.addEventListener('pointerleave', () => { hovering = false; });
+  track.addEventListener('focusin', () => { focused = true; });
+  track.addEventListener('focusout', () => { focused = false; });
+
+  if (prevBtn) prevBtn.addEventListener('click', () => glide(-1));
+  if (nextBtn) nextBtn.addEventListener('click', () => glide(1));
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(track);
+  }
+  window.addEventListener('resize', () => {
+    measure();
+    pos = wrap(pos);
+    apply();
+  });
+
+  measure();
+  requestAnimationFrame(frame);
 }
 
 // Short-lived spark particles flying out of a pierced node

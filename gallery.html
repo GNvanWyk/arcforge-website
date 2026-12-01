@@ -24,13 +24,13 @@
 
   <!-- Tailwind CSS via CDN (theme config in tailwind-config.js) -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="tailwind-config.js?v=rev1"></script>
+  <script src="tailwind-config.js?v=rev1-2"></script>
 
   <!-- Custom Accents & Electric Plasma Blue Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=rev1" />
+  <link rel="stylesheet" href="styles.css?v=rev1-2" />
 
   <!-- Interactive JavaScript Handlers -->
-  <script src="script.js?v=rev1" defer></script>
+  <script src="script.js?v=rev1-2" defer></script>
 </head>
 <body class="bg-[#0b1015] text-slate-100 min-h-screen selection:bg-[#00e5ff] selection:text-slate-950 relative overflow-x-hidden antialiased metal-grid-bg">
 
@@ -160,7 +160,7 @@
       </div>
 
       <!-- Project Photos (photos live in /gallery, resized to 1600px on the long edge) -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-flow-row-dense gap-6 mb-12">
 
         <!-- Project: Plasma cutting a plate (in action) -->
         <figure class="gallery-item plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
@@ -170,9 +170,9 @@
                  class="absolute inset-0 w-full h-full object-cover" />
           </div>
           <figcaption class="p-5">
-            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">In Action</span>
-            <h2 class="text-lg font-bold text-white brand-font mt-1">Plate Cutting on the Table</h2>
-            <p class="text-slate-400 text-sm mt-1 leading-relaxed">Our CNC plasma table mid-cut on a steel plate, with the water bed catching the sparks and dross.</p>
+            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Cut</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Cutting on the Table</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">It starts on our CNC plasma table: the torch pierces the plate and follows the cut path, with the water bed catching the sparks and dross.</p>
           </figcaption>
         </figure>
 
@@ -184,37 +184,53 @@
                  class="absolute inset-0 w-full h-full object-cover" />
           </div>
           <figcaption class="p-5">
-            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Client Parts</span>
-            <h2 class="text-lg font-bold text-white brand-font mt-1">Gussets &amp; Brackets</h2>
-            <p class="text-slate-400 text-sm mt-1 leading-relaxed">A full sheet of gussets, brackets and base plates with bolt holes, nested to keep material waste down.</p>
+            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Nest</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Nested on the Sheet</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">Gussets, brackets and drilled base plates nested tightly on one sheet, so as little steel as possible goes to waste.</p>
           </figcaption>
         </figure>
 
-        <!-- Project: Rectangular cut-out in a steel channel (centred on its own row at the 2-column size) -->
-        <figure class="gallery-item sm:col-span-2 sm:w-full sm:max-w-sm sm:mx-auto lg:col-span-1 lg:max-w-none plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
+        <!-- Project: Rectangular cut-out in a steel channel -->
+        <figure class="gallery-item plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
           <div class="relative aspect-[3/4] bg-slate-900">
             <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
                  alt="Plasma torch above a steel channel with a clean rectangular hole cut through its face"
                  class="absolute inset-0 w-full h-full object-cover" />
           </div>
           <figcaption class="p-5">
-            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Structural</span>
-            <h2 class="text-lg font-bold text-white brand-font mt-1">Channel Cut-Out</h2>
-            <p class="text-slate-400 text-sm mt-1 leading-relaxed">A square-cornered rectangular opening cut straight into a steel channel on the table.</p>
+            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Cut-out</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">Clean Cut-Outs</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">Openings come out square and clean, like this rectangular cut-out through the face of a steel channel.</p>
           </figcaption>
         </figure>
 
-        <!-- Nesting offcut skeletons (landscape, last and full row) -->
-        <figure class="gallery-item sm:col-span-2 lg:col-span-3 plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
-          <div class="relative aspect-video lg:aspect-[5/2] bg-slate-900">
+
+        <!-- Nesting offcut skeletons (landscape): two slots wide, with the heart (last) beside it at
+             3 columns. grid-flow-row-dense on the grid lets the heart fill the gap at 2 columns -->
+        <figure class="gallery-item sm:col-span-2 plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-video lg:aspect-auto lg:flex-1 lg:min-h-[16rem] bg-slate-900">
             <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
                  alt="Two steel sheet offcuts left after nesting and cutting parts, showing a geometric pattern of triangle and circle cut-outs, leaning against a brick wall"
                  class="absolute inset-0 w-full h-full object-cover" />
           </div>
           <figcaption class="p-5">
-            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Offcut</span>
-            <h2 class="text-lg font-bold text-white brand-font mt-1">Nesting Offcuts</h2>
-            <p class="text-slate-400 text-sm mt-1 leading-relaxed">The sheet skeletons left over after nesting and cutting a batch of parts.</p>
+            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Skeleton</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">The Leftover Skeleton</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">Once a nested batch drops out, this is what&rsquo;s left of the sheet: a skeleton of triangle and circle cut-outs.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Project: Pixel-art heart with cut-out initials -->
+        <figure class="gallery-item plasma-panel rounded-lg border border-slate-800 overflow-hidden flex flex-col">
+          <div class="relative aspect-[3/4] bg-slate-900">
+            <img src="gallery/pixel-heart-initials.jpg" width="1086" height="1448" loading="lazy" decoding="async"
+                 alt="Pixel-art steel heart with cut-out initials and a small heart, standing on a welded steel foot"
+                 class="absolute inset-0 w-full h-full object-cover" />
+          </div>
+          <figcaption class="p-5">
+            <span class="eyebrow text-[11px] font-bold uppercase tracking-widest text-[#00e5ff]">Finish</span>
+            <h2 class="text-lg font-bold text-white brand-font mt-1">The Finished Piece</h2>
+            <p class="text-slate-400 text-sm mt-1 leading-relaxed">And the end result: a pixel-art heart with cut-out initials, plasma cut from plate, given a brushed finish and welded onto a stand.</p>
           </figcaption>
         </figure>
 
