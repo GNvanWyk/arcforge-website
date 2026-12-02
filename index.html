@@ -58,6 +58,17 @@
     ]
   }
   </script>
+  <!-- Structured data: site name for search results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://arcforgedesigns.co.za/#website",
+    "name": "ArcForge Designs",
+    "alternateName": "ArcForge",
+    "url": "https://arcforgedesigns.co.za/"
+  }
+  </script>
 
   <!-- Favicon (brand mark, theme-aware via prefers-color-scheme) -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -87,7 +98,7 @@
       <div class="flex items-center justify-between h-20">
         
         <!-- Business Logo -->
-        <a href="index.html" class="flex items-center gap-3 group">
+        <a href="/" class="flex items-center gap-3 group">
           <div class="w-14 h-14 rounded-md bg-slate-900 border border-[#00e5ff]/40 flex items-center justify-center shadow-lg shadow-[#00e5ff]/20 group-hover:scale-105 group-hover:border-[#00e5ff] transition-all duration-300">
             <!-- ArcForge Designs Brand Mark -->
             <svg class="w-9 h-9 text-[#00e5ff] drop-shadow-[0_0_6px_rgba(0,240,255,0.7)]" viewBox="0 0 511.93399 525.23798" xmlns="http://www.w3.org/2000/svg">
@@ -109,9 +120,9 @@
           <a href="#services" class="hover:text-[#00e5ff] transition-colors">Services</a>
           <a href="#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities</a>
           <a href="#how-it-works" class="hover:text-[#00e5ff] transition-colors">How It Works</a>
-          <a href="faq.html" class="hover:text-[#00e5ff] transition-colors">FAQ</a>
-          <a href="gallery.html" class="hover:text-[#00e5ff] transition-colors">Gallery</a>
-          <a href="about.html" class="hover:text-[#00e5ff] transition-colors">About Us</a>
+          <a href="/faq" class="hover:text-[#00e5ff] transition-colors">FAQ</a>
+          <a href="/gallery" class="hover:text-[#00e5ff] transition-colors">Gallery</a>
+          <a href="/about" class="hover:text-[#00e5ff] transition-colors">About Us</a>
         </nav>
 
         <!-- Header Controls (Theme Toggle & CTA Button) -->
@@ -177,9 +188,9 @@
       <a href="#services" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Services</a>
       <a href="#capabilities" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Capabilities</a>
       <a href="#how-it-works" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">How It Works</a>
-      <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">FAQ</a>
-      <a href="gallery.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Gallery</a>
-      <a href="about.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">About Us</a>
+      <a href="/faq" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">FAQ</a>
+      <a href="/gallery" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">Gallery</a>
+      <a href="/about" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-slate-800/80 hover:text-[#00e5ff]">About Us</a>
       <div class="pt-3">
         <a href="#quote" class="btn-plasma-primary block text-center w-full py-3 rounded-lg text-sm font-bold uppercase tracking-wider">
           Request Quote
@@ -298,7 +309,7 @@
           </div>
 
           <!-- Link to the interactive draw-and-cut page -->
-          <a href="cut-your-own.html" class="btn-secondary-mode flex items-center justify-center gap-2 w-full px-5 py-3 rounded-md text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
+          <a href="/cut-your-own" class="btn-secondary-mode flex items-center justify-center gap-2 w-full px-5 py-3 rounded-md text-sm font-semibold text-slate-200 bg-slate-900/80 hover:bg-slate-800 border border-slate-700/80 hover:border-[#00e5ff]/50 hover:text-[#00e5ff] transition-all">
             <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
             </svg>
@@ -461,7 +472,7 @@
           <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight brand-font leading-tight">Straight off the table</h2>
         </div>
         <div class="flex items-center gap-5 shrink-0">
-          <a href="gallery.html" class="inline-flex items-center text-sm font-bold text-[#00e5ff] hover:text-white uppercase tracking-wider group">
+          <a href="/gallery" class="inline-flex items-center text-sm font-bold text-[#00e5ff] hover:text-white uppercase tracking-wider group">
             <span>View the gallery</span>
             <span class="ml-1 transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
           </a>
@@ -481,7 +492,7 @@
            loops (it appends hidden clones of the tiles). Without JS it's a plain swipeable strip. -->
       <div role="region" aria-roledescription="carousel" aria-label="Recent work photos">
         <div id="work-track" data-carousel-track class="no-scrollbar flex gap-4 overflow-x-auto">
-          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <a href="/gallery" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
             <img src="gallery/plasma-cutting-plate.jpg" width="1080" height="1440" loading="lazy" decoding="async"
                  alt="CNC plasma torch mid-cut on a steel plate, sparks flying across the water table"
                  class="absolute inset-0 w-full h-full object-cover object-[50%_75%]" />
@@ -490,7 +501,7 @@
               <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Plasma cutting</span>
             </span>
           </a>
-          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <a href="/gallery" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
             <img src="gallery/gussets-brackets-sheet.jpg" width="900" height="1600" loading="lazy" decoding="async"
                  alt="Steel sheet with nested gussets, brackets and drilled base plates cut out"
                  class="absolute inset-0 w-full h-full object-cover" />
@@ -499,7 +510,7 @@
               <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Nested parts</span>
             </span>
           </a>
-          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <a href="/gallery" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
             <img src="gallery/channel-cutout.jpg" width="900" height="1600" loading="lazy" decoding="async"
                  alt="Steel channel with a clean rectangular hole plasma cut through its face"
                  class="absolute inset-0 w-full h-full object-cover" />
@@ -508,7 +519,7 @@
               <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">Clean cut-outs</span>
             </span>
           </a>
-          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <a href="/gallery" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
             <img src="gallery/nesting-offcuts.jpg" width="1600" height="900" loading="lazy" decoding="async"
                  alt="Steel sheet skeletons left after nesting, with a pattern of triangle and circle cut-outs"
                  class="absolute inset-0 w-full h-full object-cover" />
@@ -517,7 +528,7 @@
               <span class="block text-sm sm:text-base font-bold text-white brand-font mt-0.5">What&rsquo;s left over</span>
             </span>
           </a>
-          <a href="gallery.html" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
+          <a href="/gallery" class="work-tile group relative block shrink-0 w-[72%] sm:w-[calc((100%-2rem)/2.5)] lg:w-[calc((100%-3rem)/4)] aspect-[3/4] overflow-hidden rounded-lg border border-slate-800 bg-slate-900">
             <img src="gallery/pixel-heart-initials.jpg" width="1086" height="1448" loading="lazy" decoding="async"
                  alt="Pixel-art steel heart with cut-out initials, standing on a welded steel foot"
                  class="absolute inset-0 w-full h-full object-cover" />
@@ -731,7 +742,7 @@
     <!-- Deposit & Terms Note -->
     <p class="mt-10 text-sm text-slate-400 max-w-2xl leading-relaxed">
       Once you approve the drawings and quote, a deposit or upfront payment (as stated on your quote) confirms your order before material is purchased or cutting begins.
-      All work is carried out under our <a href="terms.html" class="text-[#00e5ff] font-semibold hover:underline">Terms &amp; Conditions of Trade</a>.
+      All work is carried out under our <a href="/terms" class="text-[#00e5ff] font-semibold hover:underline">Terms &amp; Conditions of Trade</a>.
     </p>
   </section>
 
@@ -886,9 +897,9 @@
             />
             <span>
               I agree to the
-              <a href="terms.html" target="_blank" rel="noopener" class="text-[#00e5ff] font-semibold underline underline-offset-2 hover:no-underline">Terms &amp; Conditions of Trade</a>
+              <a href="/terms" target="_blank" rel="noopener" class="text-[#00e5ff] font-semibold underline underline-offset-2 hover:no-underline">Terms &amp; Conditions of Trade</a>
               and have read the
-              <a href="privacy.html" target="_blank" rel="noopener" class="text-[#00e5ff] font-semibold underline underline-offset-2 hover:no-underline">Privacy Policy</a>. <span class="text-[#00e5ff]">*</span>
+              <a href="/privacy" target="_blank" rel="noopener" class="text-[#00e5ff] font-semibold underline underline-offset-2 hover:no-underline">Privacy Policy</a>. <span class="text-[#00e5ff]">*</span>
             </span>
           </label>
         </div>
@@ -1026,10 +1037,10 @@
           <ul class="space-y-2.5 text-xs text-slate-400 font-medium">
             <li><a href="#services" class="hover:text-[#00e5ff] transition-colors">CNC Plasma Cutting</a></li>
             <li><a href="#capabilities" class="hover:text-[#00e5ff] transition-colors">Capabilities & Tolerances</a></li>
-            <li><a href="gallery.html" class="hover:text-[#00e5ff] transition-colors">Project Gallery</a></li>
-            <li><a href="cut-your-own.html" class="hover:text-[#00e5ff] transition-colors">Try the Virtual CNC Table</a></li>
+            <li><a href="/gallery" class="hover:text-[#00e5ff] transition-colors">Project Gallery</a></li>
+            <li><a href="/cut-your-own" class="hover:text-[#00e5ff] transition-colors">Try the Virtual CNC Table</a></li>
             <li><a href="#how-it-works" class="hover:text-[#00e5ff] transition-colors">Ordering Process</a></li>
-            <li><a href="about.html" class="hover:text-[#00e5ff] transition-colors">About Us</a></li>
+            <li><a href="/about" class="hover:text-[#00e5ff] transition-colors">About Us</a></li>
             <li><a href="#quote" class="hover:text-[#00e5ff] transition-colors">Request a Quote</a></li>
           </ul>
         </div>
@@ -1038,9 +1049,9 @@
         <div>
           <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Connect & Legal</h4>
           <ul class="space-y-2.5 text-xs text-slate-400 font-medium mb-6">
-            <li><a href="privacy.html" class="hover:text-[#00e5ff] transition-colors">Privacy Policy</a></li>
-            <li><a href="terms.html" class="hover:text-[#00e5ff] transition-colors">Terms &amp; Conditions</a></li>
-            <li><a href="faq.html" class="hover:text-[#00e5ff] transition-colors">FAQ</a></li>
+            <li><a href="/privacy" class="hover:text-[#00e5ff] transition-colors">Privacy Policy</a></li>
+            <li><a href="/terms" class="hover:text-[#00e5ff] transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="/faq" class="hover:text-[#00e5ff] transition-colors">FAQ</a></li>
           </ul>
           
           <!-- Social Icons -->
