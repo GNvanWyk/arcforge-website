@@ -589,6 +589,24 @@ html.light .thk-bar {
   }
 }
 
+/* The captions sit on a dark photo gradient, so they keep their dark-mode
+   colours in light mode too (beats the global html.light overrides). */
+html.light .work-tile .text-white {
+  color: #ffffff !important;
+}
+
+html.light .work-tile .text-\[\#38f5ff\] {
+  color: #38f5ff !important;
+}
+
+html.light .work-tile.bg-slate-900 {
+  background-color: #0f172a !important;
+}
+
+html.light .work-tile.border-slate-800 {
+  border-color: #1e293b !important;
+}
+
 /* Interactive File Upload Zone */
 .upload-dropzone {
   border: 2px dashed rgba(0, 229, 255, 0.35);

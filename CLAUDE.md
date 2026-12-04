@@ -31,7 +31,7 @@ npx wrangler pages deploy . --project-name=arcforge-website
 
 Since there's no build pipeline, edits to `index.html`/`styles.css`/`script.js` are visible on refresh — no compile step.
 
-**Cache busting:** Cloudflare lets browsers keep CSS/JS for 4 hours (`max-age=14400`), while HTML is re-checked on every visit. So every page links its local CSS/JS with a version query (currently `?v=rev1-2` on `styles.css`, `script.js`, `tailwind-config.js`, `cnc-sim.js` and `cnc-draw.js`). **Whenever you change any of those files, bump the `?v=` value on all seven pages in the same commit** (e.g. `?v=rev1-2` → `?v=rev1-3`), or returning visitors will get new HTML with the old CSS/JS for up to 4 hours.
+**Cache busting:** Cloudflare lets browsers keep CSS/JS for 4 hours (`max-age=14400`), while HTML is re-checked on every visit. So every page links its local CSS/JS with a version query (currently `?v=rev1-3` on `styles.css`, `script.js`, `tailwind-config.js`, `cnc-sim.js` and `cnc-draw.js`). **Whenever you change any of those files, bump the `?v=` value on all seven pages in the same commit** (e.g. `?v=rev1-3` → `?v=rev1-4`), or returning visitors will get new HTML with the old CSS/JS for up to 4 hours.
 
 ## Versions (V1 / REV1)
 
