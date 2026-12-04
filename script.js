@@ -52,6 +52,8 @@ function initThemeToggle() {
     if (typeof window._refreshNavbarScroll === 'function') {
       window._refreshNavbarScroll();
     }
+    // Let other features (e.g. the Turnstile widget) follow the theme
+    document.dispatchEvent(new CustomEvent('arcforge:themechange', { detail: { theme } }));
   }
 
   function updateButtons(isDark) {
@@ -468,15 +470,36 @@ function initQuoteForm() {
  * Cloudflare Turnstile on the quote form. The api.js script is loaded with
  * render=explicit (index.html only), so the widget is rendered here: compact
  * (150px wide) when there's less than 300px of room, as on most phones, and
- * the normal 300px size otherwise. Keeps the site key and theme from the
- * .cf-turnstile element's data attributes.
+ * the normal 300px size otherwise. Takes the site key from the .cf-turnstile
+ * element's data-sitekey. The theme follows the site's dark/light toggle (not
+ * the device setting); Turnstile can't change theme once drawn, so a toggle
+ * removes and redraws the widget, which means the check has to pass again.
  */
 function initTurnstile() {
   const el = document.querySelector('#quote-form .cf-turnstile');
   if (!el) return;
 
+  // Tell initQuoteForm when the check passes or lapses, so it can enable
+  // or disable the submit button
+  const setVerified = (ok) => {
+    el.dataset.verified = ok ? 'true' : 'false';
+    const form = el.closest('form');
+    if (form) form.dispatchEvent(new Event('turnstile:change'));
+  };
+
+  const siteTheme = () =>
+    document.documentElement.classList.contains('light') ? 'light' : 'dark';
+
+  document.addEventListener('arcforge:themechange', () => {
+    if (!window.turnstile || window._turnstileWidgetId == null) return; // not drawn yet; render() reads the theme
+    try { window.turnstile.remove(window._turnstileWidgetId); } catch { /* widget gone */ }
+    window._turnstileWidgetId = null;
+    setVerified(false);
+    render();
+  });
+
   let tries = 0;
-  const render = () => {
+  function render() {
     if (!window.turnstile || typeof window.turnstile.render !== 'function') {
       // api.js loads async; wait for it (up to ~30s)
       if (++tries < 300) setTimeout(render, 100);
@@ -484,17 +507,10 @@ function initTurnstile() {
     }
     const compact = (el.parentElement ? el.parentElement.clientWidth : 0) < 300;
     if (compact && el.parentElement) el.parentElement.style.minHeight = '140px';
-    // Tell initQuoteForm when the check passes or lapses, so it can enable
-    // or disable the submit button
-    const setVerified = (ok) => {
-      el.dataset.verified = ok ? 'true' : 'false';
-      const form = el.closest('form');
-      if (form) form.dispatchEvent(new Event('turnstile:change'));
-    };
     try {
       window._turnstileWidgetId = window.turnstile.render(el, {
         sitekey: el.dataset.sitekey,
-        theme: el.dataset.theme || 'auto',
+        theme: siteTheme(),
         size: compact ? 'compact' : 'normal',
         callback: () => setVerified(true),
         'expired-callback': () => setVerified(false),
@@ -502,7 +518,7 @@ function initTurnstile() {
         'error-callback': () => setVerified(false),
       });
     } catch { /* already rendered */ }
-  };
+  }
   render();
 }
 
